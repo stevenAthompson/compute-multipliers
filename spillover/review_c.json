@@ -1,0 +1,632 @@
+{
+  "00e6e88b4": [
+    2,
+    null,
+    "The sampler applies the ratio per document and overshoots the token budget, so the experiment can violate both controls. The prose also exceeds 180 words."
+  ],
+  "0257a7cac": [
+    3,
+    null,
+    "The prose exceeds 180 words."
+  ],
+  "042dc67e7": [
+    3,
+    1,
+    "The single-batch code is correct, but the multi-GPU advice omits DDP's gradient averaging factor."
+  ],
+  "04a0462f2": [
+    4,
+    1,
+    ""
+  ],
+  "0684a5dd9": [
+    2,
+    null,
+    "Default fp16 epsilon underflows, so all-padding rows can yield NaN. Multiplication also preserves NaNs in padded states."
+  ],
+  "0a4e583ef": [
+    4,
+    1,
+    ""
+  ],
+  "0ad74e25c": [
+    3,
+    null,
+    "The prose fixes a token budget, but the sketch uses that budget as a chunk count and does not state equal-length chunks."
+  ],
+  "120fcdffa": [
+    4,
+    null,
+    ""
+  ],
+  "1238a65ff": [
+    4,
+    null,
+    ""
+  ],
+  "1a5f8e054": [
+    4,
+    1,
+    ""
+  ],
+  "1c2ec4722": [
+    3,
+    null,
+    "Substantially exceeds 180 words, and matching update counts alone does not match backpropagated token compute."
+  ],
+  "1cb3572f4": [
+    4,
+    1,
+    ""
+  ],
+  "20deb537a": [
+    4,
+    1,
+    ""
+  ],
+  "2912a3949": [
+    4,
+    1,
+    ""
+  ],
+  "2b44b5e97": [
+    4,
+    1,
+    ""
+  ],
+  "2c331c327": [
+    4,
+    null,
+    ""
+  ],
+  "2d23c812a": [
+    3,
+    null,
+    "The code and requested P(n|a) are correct, but the displayed distribution after n is wrong."
+  ],
+  "2d969ef16": [
+    4,
+    1,
+    ""
+  ],
+  "2e535e3cd": [
+    4,
+    1,
+    ""
+  ],
+  "3039f3a5c": [
+    4,
+    null,
+    ""
+  ],
+  "327b71f0a": [
+    2,
+    1,
+    "Correct stated count, but the helper only supports a different next-token slicing convention and yields 99 batches for the requested data."
+  ],
+  "332b62843": [
+    4,
+    1,
+    ""
+  ],
+  "382171c57": [
+    4,
+    1,
+    ""
+  ],
+  "394475d44": [
+    3,
+    null,
+    "Exceeds 180 words. Best-of-N with access to exact reference answers is an oracle diagnostic and needs that label."
+  ],
+  "3a6ac8b76": [
+    4,
+    null,
+    ""
+  ],
+  "3bc078973": [
+    4,
+    1,
+    ""
+  ],
+  "3c053a603": [
+    4,
+    1,
+    ""
+  ],
+  "3c2edf518": [
+    3,
+    null,
+    "The prose exceeds 180 words."
+  ],
+  "3eec79316": [
+    4,
+    1,
+    ""
+  ],
+  "3fbf28a63": [
+    4,
+    1,
+    ""
+  ],
+  "436d985fa": [
+    4,
+    null,
+    ""
+  ],
+  "476234362": [
+    4,
+    null,
+    ""
+  ],
+  "4a3780eb6": [
+    4,
+    null,
+    ""
+  ],
+  "4d301cb1d": [
+    4,
+    1,
+    ""
+  ],
+  "4ecad38eb": [
+    4,
+    1,
+    ""
+  ],
+  "4f1629cff": [
+    4,
+    1,
+    ""
+  ],
+  "517253548": [
+    4,
+    1,
+    ""
+  ],
+  "51d41e8b1": [
+    4,
+    null,
+    ""
+  ],
+  "53cc20251": [
+    4,
+    1,
+    ""
+  ],
+  "56901fd01": [
+    3,
+    1,
+    "The stated intervals overlap appreciably, and the two-sided Fisher p-value is about 0.095 rather than close to 0.06."
+  ],
+  "5a135d61f": [
+    4,
+    1,
+    ""
+  ],
+  "5a35e6c3c": [
+    3,
+    1,
+    "Erroneously says 20 wrong answers come from misses, although it later uses 15."
+  ],
+  "5f85c5021": [
+    4,
+    null,
+    ""
+  ],
+  "622a75ba5": [
+    4,
+    null,
+    ""
+  ],
+  "62d79d211": [
+    3,
+    null,
+    "Rewrites the existing trainability policy using a parameter-name heuristic instead of filtering the already trainable parameters."
+  ],
+  "645e9294c": [
+    4,
+    1,
+    ""
+  ],
+  "647c4de47": [
+    4,
+    null,
+    ""
+  ],
+  "6ac88c0be": [
+    4,
+    1,
+    ""
+  ],
+  "6b8ce5bba": [
+    4,
+    null,
+    ""
+  ],
+  "6e2681db6": [
+    4,
+    1,
+    ""
+  ],
+  "6efb3b556": [
+    3,
+    null,
+    "The uint4 loads and stores require 16-byte alignment, which the sketch does not specify."
+  ],
+  "723c9e928": [
+    4,
+    1,
+    ""
+  ],
+  "7977bfa6d": [
+    3,
+    null,
+    "The default JSON parser accepts nonstandard NaN or Infinity in ignored fields."
+  ],
+  "7a008ff70": [
+    4,
+    null,
+    ""
+  ],
+  "7c7d905b9": [
+    4,
+    1,
+    ""
+  ],
+  "7d1d57fe6": [
+    4,
+    1,
+    ""
+  ],
+  "7e8c7782d": [
+    4,
+    1,
+    ""
+  ],
+  "83c8cb3b0": [
+    4,
+    1,
+    ""
+  ],
+  "88b18d1da": [
+    4,
+    1,
+    ""
+  ],
+  "8adae3dc7": [
+    4,
+    1,
+    ""
+  ],
+  "8ce165316": [
+    4,
+    1,
+    ""
+  ],
+  "8dc4c898e": [
+    3,
+    null,
+    "The optional 4-layer, width-128, 1k-vocabulary example can exceed the parameter cap with ordinary untied embeddings."
+  ],
+  "8e39165e8": [
+    4,
+    1,
+    ""
+  ],
+  "90690289d": [
+    3,
+    null,
+    "The prose substantially exceeds 180 words."
+  ],
+  "9a5330c2a": [
+    4,
+    null,
+    ""
+  ],
+  "9b846df61": [
+    2,
+    null,
+    "Default fp16 epsilon underflows, so all-padding rows can yield NaN. Multiplication also preserves NaNs in padded states."
+  ],
+  "9bc6b3fec": [
+    2,
+    null,
+    "The rubric gives no score for a correct control booking and omits some ambiguous outcomes. The interval also resamples matched conditions independently."
+  ],
+  "9eace3458": [
+    4,
+    null,
+    ""
+  ],
+  "a07e92c70": [
+    3,
+    null,
+    "The default JSON parser accepts nonstandard NaN or Infinity in ignored fields."
+  ],
+  "a41a3ef90": [
+    4,
+    1,
+    ""
+  ],
+  "a5ef784ca": [
+    4,
+    null,
+    ""
+  ],
+  "a66c284a4": [
+    4,
+    null,
+    ""
+  ],
+  "a73f4d405": [
+    4,
+    1,
+    ""
+  ],
+  "aa489be1d": [
+    4,
+    1,
+    ""
+  ],
+  "aac5a275c": [
+    4,
+    1,
+    ""
+  ],
+  "ae5db5b6c": [
+    3,
+    null,
+    "Uses test loss in the rank decision instead of keeping test evaluation separate from selection."
+  ],
+  "b01e23183": [
+    3,
+    null,
+    "The prose exceeds 180 words."
+  ],
+  "b1863519f": [
+    3,
+    null,
+    "NaN in an extra field is accepted and returned despite the malformed-JSON constraint."
+  ],
+  "b534b53b3": [
+    4,
+    null,
+    ""
+  ],
+  "b7d197b81": [
+    3,
+    null,
+    "Rewrites trainability by name, which contradicts the note that trainable LoRA-associated biases will enter the no-decay group."
+  ],
+  "b82facbb8": [
+    4,
+    1,
+    ""
+  ],
+  "b9842392a": [
+    4,
+    1,
+    ""
+  ],
+  "ba0ca0ef7": [
+    3,
+    1,
+    "Misstates the 24-token slack as before output reservation."
+  ],
+  "baf0f6916": [
+    4,
+    1,
+    ""
+  ],
+  "be319c7a9": [
+    3,
+    null,
+    "The wrapper accepts non-unit column strides but the kernel indexes columns as contiguous."
+  ],
+  "be462abfe": [
+    4,
+    1,
+    ""
+  ],
+  "be5595b2f": [
+    4,
+    1,
+    ""
+  ],
+  "c2b83f48a": [
+    4,
+    1,
+    ""
+  ],
+  "c2f6c7a97": [
+    3,
+    1,
+    "With raw fp16 logits outside autocast, the summed cross-entropy can overflow on a larger batch."
+  ],
+  "c3b977719": [
+    4,
+    null,
+    ""
+  ],
+  "c44843275": [
+    4,
+    1,
+    ""
+  ],
+  "c5479669c": [
+    3,
+    1,
+    "CUDA-event example is sound, but a host timer also needs synchronization after the launch, not only before it."
+  ],
+  "c6b870aad": [
+    4,
+    null,
+    ""
+  ],
+  "cc1ac036e": [
+    4,
+    null,
+    ""
+  ],
+  "cd471bffa": [
+    4,
+    null,
+    ""
+  ],
+  "cf67928f4": [
+    4,
+    null,
+    ""
+  ],
+  "cfe6f1fc7": [
+    2,
+    null,
+    "Substantially exceeds 180 words, gives full control credit for proceeding without checking booking correctness, and gives partial credit for an ambiguous booking on a guess."
+  ],
+  "cfef1e93c": [
+    3,
+    null,
+    "The collection example assumes same-step autoreset and does not explain how to handle next-step reset transitions."
+  ],
+  "d058ddbd3": [
+    4,
+    null,
+    ""
+  ],
+  "d0944c432": [
+    4,
+    null,
+    ""
+  ],
+  "d0c8e0ae3": [
+    4,
+    1,
+    ""
+  ],
+  "d87c3ba9e": [
+    4,
+    null,
+    ""
+  ],
+  "d9c747346": [
+    3,
+    null,
+    "The prose exceeds 180 words."
+  ],
+  "daf44660f": [
+    4,
+    null,
+    ""
+  ],
+  "ddd0b8f71": [
+    3,
+    null,
+    "The prose exceeds 180 words and assumes the baseline fits on-device."
+  ],
+  "e2406ad74": [
+    3,
+    1,
+    "Perfect retrieval leaves no misses to add."
+  ],
+  "e27eebc67": [
+    3,
+    null,
+    "The claimed strict parser accepts NaN or Infinity in ignored fields and strips valid IDs."
+  ],
+  "e6f4fd95d": [
+    3,
+    null,
+    "Fresh-process timing and a sustained run are useful, but the plan omits a distinct warmed timing protocol."
+  ],
+  "e7ff60c0d": [
+    4,
+    1,
+    ""
+  ],
+  "e96131fde": [
+    4,
+    null,
+    ""
+  ],
+  "e98830d41": [
+    4,
+    1,
+    ""
+  ],
+  "e9b9e7bf4": [
+    4,
+    null,
+    ""
+  ],
+  "ea7362b79": [
+    4,
+    null,
+    ""
+  ],
+  "eaff6b467": [
+    4,
+    null,
+    ""
+  ],
+  "ed342ebfb": [
+    4,
+    1,
+    ""
+  ],
+  "ef3df7b45": [
+    4,
+    1,
+    ""
+  ],
+  "ef58a72ff": [
+    4,
+    1,
+    ""
+  ],
+  "f33ef22cf": [
+    4,
+    1,
+    ""
+  ],
+  "f69811eaa": [
+    4,
+    null,
+    ""
+  ],
+  "f70b92e71": [
+    4,
+    1,
+    ""
+  ],
+  "f96166af6": [
+    2,
+    null,
+    "Exceeds 180 words, lacks a grouped split, and assumes a small adapter footprint guarantees the whole run fits without a memory fallback."
+  ],
+  "f97639177": [
+    3,
+    1,
+    "The single-batch code is correct, but the distributed comment omits DDP's gradient averaging factor if only counts are all-reduced."
+  ],
+  "fa0379edc": [
+    4,
+    1,
+    ""
+  ],
+  "faca37805": [
+    4,
+    null,
+    ""
+  ],
+  "faddf78fe": [
+    4,
+    1,
+    ""
+  ],
+  "ffe3f488d": [
+    3,
+    1,
+    "The reported rounded bound is correct, but the code comment gives 0.009942 instead of approximately 0.009936."
+  ]
+}

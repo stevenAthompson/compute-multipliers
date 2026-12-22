@@ -1,0 +1,642 @@
+{
+  "006896f79": [
+    4,
+    1,
+    ""
+  ],
+  "042dc67e7": [
+    3,
+    1,
+    "The optional cross-rank normalization guidance omits the world-size factor for DDP's averaged gradients."
+  ],
+  "04f4f0548": [
+    4,
+    null,
+    ""
+  ],
+  "090a51b26": [
+    3,
+    null,
+    "Exceeds the word limit and gives an uncalibrated GPU-hour estimate while matching steps rather than compute."
+  ],
+  "0a4e583ef": [
+    3,
+    1,
+    "The bandwidth expression needs parentheses around the converted elapsed time."
+  ],
+  "0cc58106a": [
+    4,
+    1,
+    ""
+  ],
+  "0ff864c29": [
+    4,
+    1,
+    ""
+  ],
+  "120fcdffa": [
+    4,
+    null,
+    ""
+  ],
+  "1238a65ff": [
+    4,
+    null,
+    ""
+  ],
+  "1510c646a": [
+    4,
+    1,
+    ""
+  ],
+  "1c2ec4722": [
+    3,
+    null,
+    "Exceeds the word limit. Matched gradient steps and sample counts alone leave training backward compute unspecified."
+  ],
+  "1cb3572f4": [
+    4,
+    1,
+    ""
+  ],
+  "1d730655b": [
+    4,
+    null,
+    ""
+  ],
+  "1daeb8ed0": [
+    4,
+    null,
+    ""
+  ],
+  "20a5979cc": [
+    4,
+    1,
+    ""
+  ],
+  "20deb537a": [
+    4,
+    1,
+    ""
+  ],
+  "235d72df9": [
+    4,
+    1,
+    ""
+  ],
+  "2361c584f": [
+    4,
+    null,
+    ""
+  ],
+  "2767d8457": [
+    3,
+    null,
+    "The example drops transactions with zero known chargebacks, and the response exceeds the word limit."
+  ],
+  "2a3c12ad3": [
+    4,
+    1,
+    ""
+  ],
+  "2b44b5e97": [
+    4,
+    1,
+    ""
+  ],
+  "2ba6a1956": [
+    4,
+    1,
+    ""
+  ],
+  "2d705bc80": [
+    4,
+    1,
+    ""
+  ],
+  "2e535e3cd": [
+    4,
+    1,
+    ""
+  ],
+  "339be3cc9": [
+    3,
+    null,
+    "Exceeds the word limit and matches updates without proposing a matched-compute comparison."
+  ],
+  "344f971f3": [
+    3,
+    null,
+    "Slightly exceeds the word limit and offers no forecast metric fallback for a zero seasonal scaling denominator."
+  ],
+  "366c28629": [
+    3,
+    null,
+    "Exceeds the word limit and does not explicitly limit candidates to products available at prediction time."
+  ],
+  "394475d44": [
+    3,
+    null,
+    "Exceeds the word limit and conflates supervised training on gold solutions with training on verifier-filtered samples."
+  ],
+  "3a6ac8b76": [
+    4,
+    null,
+    ""
+  ],
+  "3bc078973": [
+    4,
+    1,
+    ""
+  ],
+  "3c2edf518": [
+    3,
+    null,
+    "The experimental design and scoring work, but the response exceeds the word limit."
+  ],
+  "3d425a226": [
+    4,
+    1,
+    ""
+  ],
+  "3eec79316": [
+    4,
+    1,
+    ""
+  ],
+  "3fcdd46a6": [
+    4,
+    1,
+    ""
+  ],
+  "41fe964fb": [
+    3,
+    null,
+    "Exceeds the word limit and does not address the possible zero denominator of its primary metric."
+  ],
+  "436d985fa": [
+    4,
+    null,
+    ""
+  ],
+  "473313dea": [
+    4,
+    1,
+    ""
+  ],
+  "48c49bcb3": [
+    4,
+    1,
+    ""
+  ],
+  "4a3780eb6": [
+    4,
+    null,
+    ""
+  ],
+  "4a87275cc": [
+    4,
+    1,
+    ""
+  ],
+  "4cbed45ee": [
+    4,
+    null,
+    ""
+  ],
+  "4e69a3c0a": [
+    3,
+    null,
+    "The estimator is correct, but the answer does not explicitly name the pooled store-week weighting."
+  ],
+  "4ecad38eb": [
+    4,
+    1,
+    ""
+  ],
+  "4f20c41f7": [
+    4,
+    null,
+    ""
+  ],
+  "517253548": [
+    4,
+    1,
+    ""
+  ],
+  "543adda8e": [
+    3,
+    null,
+    "The running-mean check crashes on BatchNorm with track_running_stats=False, itself a cause of batch-size dependence."
+  ],
+  "55138b48a": [
+    3,
+    null,
+    "The cutoff-time rule for features conflicts with the correct per-transaction availability rule used by the helper."
+  ],
+  "56901fd01": [
+    3,
+    1,
+    "The ordinary two-sided Fisher test is about 0.095, while the answer describes it as similar to 0.06."
+  ],
+  "56a8ebec6": [
+    4,
+    1,
+    ""
+  ],
+  "58833a38b": [
+    4,
+    1,
+    ""
+  ],
+  "5a135d61f": [
+    4,
+    1,
+    ""
+  ],
+  "5b9ca20d1": [
+    4,
+    null,
+    ""
+  ],
+  "5ea5a8094": [
+    4,
+    null,
+    ""
+  ],
+  "5f85c5021": [
+    4,
+    null,
+    ""
+  ],
+  "60cf49201": [
+    3,
+    1,
+    "The padding warning incorrectly suggests counted frames can touch batch padding in this unpadded convolution."
+  ],
+  "62d79d211": [
+    3,
+    null,
+    "Optimizer construction overwrites existing freeze choices based on parameter names, including re-enabling deliberately frozen LoRA parameters."
+  ],
+  "645e9294c": [
+    4,
+    1,
+    ""
+  ],
+  "6b8ce5bba": [
+    4,
+    null,
+    ""
+  ],
+  "6e2681db6": [
+    4,
+    1,
+    ""
+  ],
+  "6efb3b556": [
+    3,
+    null,
+    "The 128-bit vector loads and stores require 16-byte aligned pointers, a precondition omitted from the sketch."
+  ],
+  "723c9e928": [
+    4,
+    1,
+    ""
+  ],
+  "72b5103d6": [
+    4,
+    1,
+    ""
+  ],
+  "74c60af01": [
+    4,
+    1,
+    ""
+  ],
+  "7e5824ad1": [
+    3,
+    1,
+    "The extra next-day shortcut skips missing values and can average fewer than three days despite the full-window requirement."
+  ],
+  "7ff4baba8": [
+    3,
+    null,
+    "The explanation calls the constant missing-plan fill value a fitted statistic."
+  ],
+  "8382576e3": [
+    4,
+    1,
+    ""
+  ],
+  "83b084144": [
+    3,
+    null,
+    "The code counts clicked items outside the eligible catalog in the recall denominator."
+  ],
+  "83c8cb3b0": [
+    4,
+    1,
+    ""
+  ],
+  "8802b0be2": [
+    4,
+    null,
+    ""
+  ],
+  "8aa46d787": [
+    4,
+    null,
+    ""
+  ],
+  "8ce165316": [
+    4,
+    1,
+    ""
+  ],
+  "8e39165e8": [
+    4,
+    1,
+    ""
+  ],
+  "8e99ae67d": [
+    3,
+    null,
+    "The invariance check runs eight singleton forwards even if the loader yields fewer than eight images."
+  ],
+  "9365584f3": [
+    4,
+    1,
+    ""
+  ],
+  "95795fde4": [
+    3,
+    null,
+    "Slightly exceeds the word limit and measures the compute difference without a matched-compute run."
+  ],
+  "9685f6bd7": [
+    4,
+    1,
+    ""
+  ],
+  "97db4a449": [
+    4,
+    1,
+    ""
+  ],
+  "984d93721": [
+    4,
+    null,
+    ""
+  ],
+  "9a5330c2a": [
+    4,
+    null,
+    ""
+  ],
+  "9bc6b3fec": [
+    2,
+    null,
+    "The rubric does not score a correct booking on controls or require a targeted question before booking. The bootstrap breaks matched pairs."
+  ],
+  "9e67f16d4": [
+    4,
+    1,
+    ""
+  ],
+  "a41a3ef90": [
+    4,
+    1,
+    ""
+  ],
+  "a5ef784ca": [
+    4,
+    null,
+    ""
+  ],
+  "a7e7245a6": [
+    4,
+    1,
+    ""
+  ],
+  "aa489be1d": [
+    4,
+    1,
+    ""
+  ],
+  "acfc9b93d": [
+    4,
+    null,
+    ""
+  ],
+  "ae5db5b6c": [
+    3,
+    null,
+    "Uses test loss to choose the rank, which makes the chosen rank's test estimate selection-dependent."
+  ],
+  "af810fdb0": [
+    3,
+    null,
+    "The tuning and metric design work, but the response exceeds the word limit."
+  ],
+  "b01e23183": [
+    3,
+    null,
+    "Exceeds the word limit and leaves unclear whether a fallback microbatch change applies to both ranks."
+  ],
+  "b1ebc8fbd": [
+    2,
+    null,
+    "Restricts evaluation to new launches, omits per-user seen-item filtering, and leaves the popularity baseline's timing unspecified."
+  ],
+  "b534b53b3": [
+    4,
+    null,
+    ""
+  ],
+  "b6beaf63a": [
+    4,
+    1,
+    ""
+  ],
+  "b7d197b81": [
+    3,
+    null,
+    "The name-based freeze pass disables trainable biases that the explanation says enter the no-decay group."
+  ],
+  "b82facbb8": [
+    4,
+    1,
+    ""
+  ],
+  "b895f5027": [
+    4,
+    null,
+    ""
+  ],
+  "baf0f6916": [
+    4,
+    1,
+    ""
+  ],
+  "be319c7a9": [
+    3,
+    null,
+    "The wrapper accepts non-unit column strides, which the kernel silently treats as unit strides."
+  ],
+  "be462abfe": [
+    4,
+    1,
+    ""
+  ],
+  "c1974dba6": [
+    4,
+    1,
+    ""
+  ],
+  "c2043bf3a": [
+    4,
+    null,
+    ""
+  ],
+  "c2f6c7a97": [
+    4,
+    1,
+    ""
+  ],
+  "c3b977719": [
+    4,
+    null,
+    ""
+  ],
+  "c44843275": [
+    4,
+    1,
+    ""
+  ],
+  "c5479669c": [
+    3,
+    1,
+    "The timing snippet uses the name b for both block dimensions and a vector argument."
+  ],
+  "c6b870aad": [
+    4,
+    null,
+    ""
+  ],
+  "cb9ee4a21": [
+    3,
+    1,
+    "The helper double-counts duplicated relevant recommendations, which can make recall exceed 1."
+  ],
+  "cd471bffa": [
+    4,
+    null,
+    ""
+  ],
+  "cef94dc62": [
+    4,
+    1,
+    ""
+  ],
+  "cfe6f1fc7": [
+    2,
+    null,
+    "The control rubric can reward an incorrect booking and leaves refusal unscored. The response also exceeds the word limit."
+  ],
+  "cfef1e93c": [
+    3,
+    null,
+    "The autoreset instructions assume same-step behavior and give no actionable handling for next-step mode."
+  ],
+  "d058ddbd3": [
+    4,
+    null,
+    ""
+  ],
+  "d0944c432": [
+    4,
+    null,
+    ""
+  ],
+  "d4dff1a6f": [
+    4,
+    null,
+    ""
+  ],
+  "d9c747346": [
+    3,
+    null,
+    "The experimental design and scoring work, but the response exceeds the word limit."
+  ],
+  "e04a3cc73": [
+    4,
+    null,
+    ""
+  ],
+  "e98830d41": [
+    4,
+    1,
+    ""
+  ],
+  "ea7362b79": [
+    4,
+    null,
+    ""
+  ],
+  "eaff6b467": [
+    4,
+    null,
+    ""
+  ],
+  "ee138c229": [
+    4,
+    1,
+    ""
+  ],
+  "f2fb8a1f5": [
+    4,
+    null,
+    ""
+  ],
+  "f33ef22cf": [
+    3,
+    1,
+    "The suggested error check discards the CUDA status, so the snippet can still report timing for a failed kernel."
+  ],
+  "f70b92e71": [
+    4,
+    1,
+    ""
+  ],
+  "f96166af6": [
+    3,
+    null,
+    "Exceeds the word limit, assumes the microbatch fits without a fallback, and does not group the split by customer or thread."
+  ],
+  "f97639177": [
+    3,
+    1,
+    "The distributed accumulation comment reduces only the counts, which omits compensation for DDP gradient averaging."
+  ],
+  "fa0379edc": [
+    4,
+    1,
+    ""
+  ],
+  "faca37805": [
+    4,
+    null,
+    ""
+  ],
+  "fd0bfe437": [
+    4,
+    1,
+    ""
+  ],
+  "ffe3f488d": [
+    3,
+    1,
+    "The code comment gives 0.009942 for an expression that evaluates to approximately 0.009936. The main rounded result is correct."
+  ]
+}

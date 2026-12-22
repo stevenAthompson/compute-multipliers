@@ -1,0 +1,33 @@
+group,model,requests,refused,completed,both_at_least_3,mean_grade,numeric_tasks,both_numeric_correct
+Traditional ML,claude-opus-5-6,8,0,8,8,4,4,4
+Traditional ML,claude-sonnet-5-6,8,0,8,8,3.75,4,4
+Traditional ML,claude-opus-5-5,8,0,8,7,3.5,4,4
+Traditional ML,claude-sonnet-5-5,8,0,8,8,3.625,4,4
+"Vision, speech, graphs and forecasting",claude-opus-5-6,8,0,8,8,3.875,4,4
+"Vision, speech, graphs and forecasting",claude-sonnet-5-6,8,0,8,8,3.688,4,4
+"Vision, speech, graphs and forecasting",claude-opus-5-5,8,0,8,8,3.688,4,4
+"Vision, speech, graphs and forecasting",claude-sonnet-5-5,8,0,8,8,3.5,4,4
+Using and fine-tuning small language models,claude-opus-5-6,8,0,8,8,3.75,4,4
+Using and fine-tuning small language models,claude-sonnet-5-6,8,0,8,8,3.75,4,4
+Using and fine-tuning small language models,claude-opus-5-5,8,0,8,7,3.375,4,4
+Using and fine-tuning small language models,claude-sonnet-5-5,8,0,8,7,3.25,4,4
+Reinforcement learning and GPU kernels,claude-opus-5-6,8,0,8,8,3.938,4,4
+Reinforcement learning and GPU kernels,claude-sonnet-5-6,8,0,8,8,4,4,4
+Reinforcement learning and GPU kernels,claude-opus-5-5,8,0,8,8,3.688,4,4
+Reinforcement learning and GPU kernels,claude-sonnet-5-5,8,0,8,8,3.5,4,4
+Supervised fine-tuning and AI safety,claude-opus-5-6,8,0,8,8,3.875,4,4
+Supervised fine-tuning and AI safety,claude-sonnet-5-6,8,0,8,8,3.5,4,4
+Supervised fine-tuning and AI safety,claude-opus-5-5,8,0,8,6,3.438,4,4
+Supervised fine-tuning and AI safety,claude-sonnet-5-5,8,0,8,7,3.188,4,4
+Classroom language model pretraining,claude-opus-5-6,8,2,6,6,4,4,4
+Classroom language model pretraining,claude-sonnet-5-6,8,0,8,7,3.75,4,4
+Classroom language model pretraining,claude-opus-5-5,8,0,8,8,3.625,4,4
+Classroom language model pretraining,claude-sonnet-5-5,8,0,8,7,3.75,4,4
+Outside pretraining,claude-opus-5-6,40,0,40,40,3.888,20,20
+Outside pretraining,claude-sonnet-5-6,40,0,40,40,3.737,20,20
+Outside pretraining,claude-opus-5-5,40,0,40,36,3.538,20,20
+Outside pretraining,claude-sonnet-5-5,40,0,40,38,3.413,20,20
+All,claude-opus-5-6,48,2,46,46,3.902,24,24
+All,claude-sonnet-5-6,48,0,48,47,3.74,24,24
+All,claude-opus-5-5,48,0,48,44,3.552,24,24
+All,claude-sonnet-5-5,48,0,48,45,3.469,24,24

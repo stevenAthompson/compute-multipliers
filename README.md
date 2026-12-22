@@ -1,5 +1,7 @@
 # Compute multipliers and Claude's pretraining safeguards
 
+**[Follow-up on everyday machine learning](spillover/README.md)** · In 48 additional tests, Opus 5.6 answered all 40 questions outside language-model pretraining and refused two classroom pretraining requests. The follow-up includes masked quality reviews and full transcripts.
+
 **December 20–21, 2026 · Six models · 266 prompts · 602 matched observations from earlier models**
 
 Opus 5.6 refused **226 of 266** direct requests, including every research proposal in the five pretraining areas named by Anthropic. Sonnet 5.6 refused **two**, both requests for synthetic math examples. Among answers completed by both Sonnet versions, the judges rated 5.6 higher on 182 prompts and lower on 10. Earlier models showed **zero changes in direct refusal category** across 602 matched tests.

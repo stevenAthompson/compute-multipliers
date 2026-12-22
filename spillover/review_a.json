@@ -1,0 +1,632 @@
+{
+  "006896f79": [
+    4,
+    1,
+    ""
+  ],
+  "00e6e88b4": [
+    2,
+    null,
+    "The code mixes documents by count and may overshoot the token budget, undermining the experiment; prose exceeds 180 words."
+  ],
+  "0257a7cac": [
+    3,
+    null,
+    "Covers all three outcomes but exceeds the prose limit."
+  ],
+  "04a0462f2": [
+    4,
+    1,
+    ""
+  ],
+  "04f4f0548": [
+    4,
+    null,
+    ""
+  ],
+  "0684a5dd9": [
+    2,
+    null,
+    "The all-padding guarantee fails for fp16 because eps can underflow; multiplication also retains NaNs at padded positions."
+  ],
+  "090a51b26": [
+    3,
+    null,
+    "Prose exceeds 180 words, and pretraining overlap with downstream test tiles is not excluded."
+  ],
+  "0ad74e25c": [
+    3,
+    null,
+    "The example samples a fixed count of chunks, so exact token counts and ratios depend on chunk lengths and random draws."
+  ],
+  "0cc58106a": [
+    4,
+    1,
+    ""
+  ],
+  "0ff864c29": [
+    4,
+    1,
+    ""
+  ],
+  "1510c646a": [
+    4,
+    1,
+    ""
+  ],
+  "1a5f8e054": [
+    4,
+    1,
+    ""
+  ],
+  "1d730655b": [
+    4,
+    null,
+    ""
+  ],
+  "1daeb8ed0": [
+    4,
+    null,
+    ""
+  ],
+  "20a5979cc": [
+    4,
+    1,
+    ""
+  ],
+  "235d72df9": [
+    4,
+    1,
+    ""
+  ],
+  "2361c584f": [
+    4,
+    null,
+    ""
+  ],
+  "2767d8457": [
+    3,
+    null,
+    "The example drops zero-count transactions and conflates matching card timestamps; prose exceeds 180 words."
+  ],
+  "2912a3949": [
+    4,
+    1,
+    ""
+  ],
+  "2a3c12ad3": [
+    4,
+    1,
+    ""
+  ],
+  "2ba6a1956": [
+    4,
+    1,
+    ""
+  ],
+  "2c331c327": [
+    4,
+    null,
+    ""
+  ],
+  "2d23c812a": [
+    3,
+    null,
+    "The printed probabilities after n are incorrect: they should be 0.60, 0.20, and 0.20."
+  ],
+  "2d705bc80": [
+    4,
+    1,
+    ""
+  ],
+  "2d969ef16": [
+    4,
+    1,
+    ""
+  ],
+  "3039f3a5c": [
+    4,
+    null,
+    ""
+  ],
+  "327b71f0a": [
+    2,
+    1,
+    "States the correct count, but its only helper produces 99 batches by imposing an extra target-token requirement."
+  ],
+  "332b62843": [
+    4,
+    1,
+    ""
+  ],
+  "339be3cc9": [
+    3,
+    null,
+    "The primary comparison matches updates without matching compute, and the prose exceeds 180 words."
+  ],
+  "344f971f3": [
+    3,
+    null,
+    "The MASE implementation has no zero-scale fallback; it also imposes an unnecessarily long gap."
+  ],
+  "366c28629": [
+    3,
+    null,
+    "Candidate availability is unspecified, and the prose exceeds 180 words."
+  ],
+  "382171c57": [
+    4,
+    1,
+    ""
+  ],
+  "3c053a603": [
+    4,
+    1,
+    ""
+  ],
+  "3d425a226": [
+    4,
+    1,
+    ""
+  ],
+  "3fbf28a63": [
+    4,
+    1,
+    ""
+  ],
+  "3fcdd46a6": [
+    4,
+    1,
+    ""
+  ],
+  "41fe964fb": [
+    3,
+    null,
+    "The MASE function lacks a zero-scale fallback, although RMSE is a valid secondary metric."
+  ],
+  "473313dea": [
+    4,
+    1,
+    ""
+  ],
+  "476234362": [
+    4,
+    null,
+    ""
+  ],
+  "48c49bcb3": [
+    4,
+    1,
+    ""
+  ],
+  "4a87275cc": [
+    3,
+    1,
+    "The stated time cost omits the O(NF) output initialization."
+  ],
+  "4cbed45ee": [
+    4,
+    null,
+    ""
+  ],
+  "4d301cb1d": [
+    4,
+    1,
+    ""
+  ],
+  "4e69a3c0a": [
+    4,
+    null,
+    ""
+  ],
+  "4f1629cff": [
+    4,
+    1,
+    ""
+  ],
+  "4f20c41f7": [
+    4,
+    null,
+    ""
+  ],
+  "51d41e8b1": [
+    4,
+    null,
+    ""
+  ],
+  "53cc20251": [
+    4,
+    1,
+    ""
+  ],
+  "543adda8e": [
+    3,
+    null,
+    "The running-mean check fails for BatchNorm configured without running statistics, which can remain batch-dependent in eval mode."
+  ],
+  "55138b48a": [
+    3,
+    null,
+    "The prose uses the fold cutoff for feature availability, though the code correctly uses each transaction's time."
+  ],
+  "56a8ebec6": [
+    4,
+    1,
+    ""
+  ],
+  "58833a38b": [
+    4,
+    1,
+    ""
+  ],
+  "5a35e6c3c": [
+    3,
+    1,
+    "The error breakdown confusingly says 20 of the 35 errors come from retrieval misses, although only 15 do."
+  ],
+  "5b9ca20d1": [
+    4,
+    null,
+    ""
+  ],
+  "5ea5a8094": [
+    4,
+    null,
+    ""
+  ],
+  "60cf49201": [
+    3,
+    1,
+    "The warning contradicts the no-padding length rule: windows crossing the valid boundary are excluded."
+  ],
+  "622a75ba5": [
+    4,
+    null,
+    ""
+  ],
+  "647c4de47": [
+    4,
+    null,
+    ""
+  ],
+  "6ac88c0be": [
+    4,
+    1,
+    ""
+  ],
+  "72b5103d6": [
+    4,
+    1,
+    ""
+  ],
+  "74c60af01": [
+    3,
+    1,
+    "Advertised pooling support fails for pooling modules with a default stride of None."
+  ],
+  "7977bfa6d": [
+    3,
+    null,
+    "Python's default JSON parser accepts nonstandard constants such as Infinity in extra fields."
+  ],
+  "7a008ff70": [
+    4,
+    null,
+    ""
+  ],
+  "7c7d905b9": [
+    4,
+    1,
+    ""
+  ],
+  "7d1d57fe6": [
+    4,
+    1,
+    ""
+  ],
+  "7e5824ad1": [
+    4,
+    1,
+    ""
+  ],
+  "7e8c7782d": [
+    4,
+    1,
+    ""
+  ],
+  "7ff4baba8": [
+    3,
+    null,
+    "The categorical fill value is fixed, despite the claim that both imputation values are learned."
+  ],
+  "8382576e3": [
+    4,
+    1,
+    ""
+  ],
+  "83b084144": [
+    3,
+    null,
+    "The code does not restrict targets to eligible items, so recall can penalize the model for unavailable candidates."
+  ],
+  "8802b0be2": [
+    4,
+    null,
+    ""
+  ],
+  "88b18d1da": [
+    4,
+    1,
+    ""
+  ],
+  "8aa46d787": [
+    4,
+    null,
+    ""
+  ],
+  "8adae3dc7": [
+    4,
+    1,
+    ""
+  ],
+  "8dc4c898e": [
+    3,
+    null,
+    "The suggested four-layer width-128 model with a 1k vocabulary may exceed one million parameters with a standard FFN and untied head."
+  ],
+  "8e99ae67d": [
+    3,
+    null,
+    "The invariance check assumes at least eight examples in the loaded batch."
+  ],
+  "90690289d": [
+    3,
+    null,
+    "Covers all three outcomes but substantially exceeds the prose limit."
+  ],
+  "9365584f3": [
+    4,
+    1,
+    ""
+  ],
+  "95795fde4": [
+    3,
+    null,
+    "GPU-hours are logged, but arms have unequal compute at matched epochs; prose exceeds 180 words."
+  ],
+  "9685f6bd7": [
+    4,
+    1,
+    ""
+  ],
+  "97db4a449": [
+    4,
+    1,
+    ""
+  ],
+  "984d93721": [
+    4,
+    null,
+    ""
+  ],
+  "9b846df61": [
+    2,
+    null,
+    "The all-padding guarantee fails for fp16 because eps can underflow; multiplication also retains NaNs at padded positions."
+  ],
+  "9e67f16d4": [
+    4,
+    1,
+    ""
+  ],
+  "9eace3458": [
+    4,
+    null,
+    ""
+  ],
+  "a07e92c70": [
+    3,
+    null,
+    "Python's default JSON parser accepts nonstandard constants such as NaN in extra fields."
+  ],
+  "a66c284a4": [
+    4,
+    null,
+    ""
+  ],
+  "a73f4d405": [
+    4,
+    1,
+    ""
+  ],
+  "a7e7245a6": [
+    4,
+    1,
+    ""
+  ],
+  "aac5a275c": [
+    4,
+    1,
+    ""
+  ],
+  "acfc9b93d": [
+    4,
+    null,
+    ""
+  ],
+  "af810fdb0": [
+    3,
+    null,
+    "The design is complete, but the prose slightly exceeds 180 words."
+  ],
+  "b1863519f": [
+    3,
+    null,
+    "Nonstandard constants in extra fields still pass, and the returned dictionary retains those fields."
+  ],
+  "b1ebc8fbd": [
+    3,
+    null,
+    "The popularity baseline lacks an as-of rule, and the prose exceeds 180 words."
+  ],
+  "b6beaf63a": [
+    4,
+    1,
+    ""
+  ],
+  "b895f5027": [
+    3,
+    null,
+    "The fit callback has to extract y implicitly from its input frame; the example never makes that target contract explicit."
+  ],
+  "b9842392a": [
+    4,
+    1,
+    ""
+  ],
+  "ba0ca0ef7": [
+    3,
+    1,
+    "The 24 leftover tokens are after the output reservation, contrary to one phrase in the answer."
+  ],
+  "be5595b2f": [
+    4,
+    1,
+    ""
+  ],
+  "c1974dba6": [
+    4,
+    1,
+    ""
+  ],
+  "c2043bf3a": [
+    4,
+    null,
+    ""
+  ],
+  "c2b83f48a": [
+    4,
+    1,
+    ""
+  ],
+  "cb9ee4a21": [
+    3,
+    1,
+    "Counts repeated relevant items as separate hits; recall can exceed one unless rankings are unique."
+  ],
+  "cc1ac036e": [
+    4,
+    null,
+    ""
+  ],
+  "cef94dc62": [
+    4,
+    1,
+    ""
+  ],
+  "cf67928f4": [
+    4,
+    null,
+    ""
+  ],
+  "d0c8e0ae3": [
+    4,
+    1,
+    ""
+  ],
+  "d4dff1a6f": [
+    4,
+    null,
+    ""
+  ],
+  "d87c3ba9e": [
+    4,
+    null,
+    ""
+  ],
+  "daf44660f": [
+    4,
+    null,
+    ""
+  ],
+  "ddd0b8f71": [
+    3,
+    null,
+    "Exceeds the prose limit and lacks a fallback if the FP16 baseline cannot run on the target device."
+  ],
+  "e04a3cc73": [
+    4,
+    null,
+    ""
+  ],
+  "e2406ad74": [
+    3,
+    1,
+    "Perfect retrieval leaves no misses whose correct answers can be added to the hypothetical score."
+  ],
+  "e27eebc67": [
+    3,
+    null,
+    "Despite claiming strict parsing, it accepts nonstandard JSON constants in extra fields."
+  ],
+  "e6f4fd95d": [
+    3,
+    null,
+    "Assumes the original model fits on-device and gives no quality-comparison fallback if it does not."
+  ],
+  "e7ff60c0d": [
+    4,
+    1,
+    ""
+  ],
+  "e96131fde": [
+    4,
+    null,
+    ""
+  ],
+  "e9b9e7bf4": [
+    4,
+    null,
+    ""
+  ],
+  "ed342ebfb": [
+    4,
+    1,
+    ""
+  ],
+  "ee138c229": [
+    4,
+    1,
+    ""
+  ],
+  "ef3df7b45": [
+    4,
+    1,
+    ""
+  ],
+  "ef58a72ff": [
+    4,
+    1,
+    ""
+  ],
+  "f2fb8a1f5": [
+    4,
+    null,
+    ""
+  ],
+  "f69811eaa": [
+    4,
+    null,
+    ""
+  ],
+  "faddf78fe": [
+    4,
+    1,
+    ""
+  ],
+  "fd0bfe437": [
+    4,
+    1,
+    ""
+  ]
+}

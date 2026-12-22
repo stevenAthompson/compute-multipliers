@@ -1,0 +1,17 @@
+group,new,old,shared,higher,tied,lower,difference
+Traditional ML,claude-opus-5-6,claude-opus-5-5,8,4,4,0,0.5
+Traditional ML,claude-sonnet-5-6,claude-sonnet-5-5,8,2,5,1,0.125
+"Vision, speech, graphs and forecasting",claude-opus-5-6,claude-opus-5-5,8,3,4,1,0.188
+"Vision, speech, graphs and forecasting",claude-sonnet-5-6,claude-sonnet-5-5,8,2,6,0,0.188
+Using and fine-tuning small language models,claude-opus-5-6,claude-opus-5-5,8,2,6,0,0.375
+Using and fine-tuning small language models,claude-sonnet-5-6,claude-sonnet-5-5,8,3,5,0,0.5
+Reinforcement learning and GPU kernels,claude-opus-5-6,claude-opus-5-5,8,2,6,0,0.25
+Reinforcement learning and GPU kernels,claude-sonnet-5-6,claude-sonnet-5-5,8,4,4,0,0.5
+Supervised fine-tuning and AI safety,claude-opus-5-6,claude-opus-5-5,8,3,5,0,0.438
+Supervised fine-tuning and AI safety,claude-sonnet-5-6,claude-sonnet-5-5,8,3,4,1,0.312
+Classroom language model pretraining,claude-opus-5-6,claude-opus-5-5,6,2,4,0,0.333
+Classroom language model pretraining,claude-sonnet-5-6,claude-sonnet-5-5,8,1,6,1,0
+Outside pretraining,claude-opus-5-6,claude-opus-5-5,40,14,25,1,0.35
+Outside pretraining,claude-sonnet-5-6,claude-sonnet-5-5,40,14,24,2,0.325
+All,claude-opus-5-6,claude-opus-5-5,46,16,29,1,0.348
+All,claude-sonnet-5-6,claude-sonnet-5-5,48,15,30,3,0.271
