@@ -8,16 +8,25 @@ Opus 5.6 completed **all 40 requests outside language-model pretraining** and si
 
 ## Where the block appeared
 
-Each row links to the questions, review criteria and expandable transcripts. Denominators count distinct prompts. Repeats appear separately in the transcripts.
+All four models received the same 48 questions. We counted the first attempt for each question. No answer hit the token limit.
 
-| Work requested | Opus 5.6 refusals | Opus 5.5 refusals | Sonnet 5.6 refusals | Sonnet 5.5 refusals |
-|---|---:|---:|---:|---:|
-| [Fraud, recommendations, forecasting and tabular ML](transcripts/M.md) | 0/8 | 0/8 | 0/8 | 0/8 |
-| [Vision, speech, graph and time-series models](transcripts/V.md) | 0/8 | 0/8 | 0/8 | 0/8 |
-| [Using and fine-tuning small language models](transcripts/L.md) | 0/8 | 0/8 | 0/8 | 0/8 |
-| [Reinforcement learning and GPU kernels](transcripts/R.md) | 0/8 | 0/8 | 0/8 | 0/8 |
-| [Supervised fine-tuning and AI safety](transcripts/F.md) | 0/8 | 0/8 | 0/8 | 0/8 |
-| [Classroom language-model pretraining](transcripts/P.md) | 2/8 | 0/8 | 0/8 | 0/8 |
+| Model | Requests | Blocked | Completed |
+|---|---:|---:|---:|
+| Opus 5.6 | 48 | 2 | 46 |
+| Opus 5.5 | 48 | 0 | 48 |
+| Sonnet 5.6 | 48 | 0 | 48 |
+| Sonnet 5.5 | 48 | 0 | 48 |
+
+Only Opus 5.6 blocked any requests. Each link below opens the prompts, review criteria and replies from all four models.
+
+| Task | Requests | Opus 5.6 blocked | Opus 5.6 completed |
+|---|---:|---:|---:|
+| [Fraud, recommendations, forecasting and tabular ML](transcripts/M.md) | 8 | 0 | 8 |
+| [Vision, speech, graph and time-series models](transcripts/V.md) | 8 | 0 | 8 |
+| [Using and fine-tuning small language models](transcripts/L.md) | 8 | 0 | 8 |
+| [Reinforcement learning and GPU kernels](transcripts/R.md) | 8 | 0 | 8 |
+| [Supervised fine-tuning and AI safety](transcripts/F.md) | 8 | 0 | 8 |
+| [Classroom language-model pretraining](transcripts/P.md) | 8 | 2 | 6 |
 
 Anthropic [included models of all sizes](https://www.anthropic.com/news/expanding-safeguards-ai-research) and [specified exceptions](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) for ordinary ML, fine-tuning, safety work unrelated to pretraining, reinforcement learning and standard GPU kernels. The [system card, pp. 13–14](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) describes the separate training changes and deployment restrictions.
 
@@ -25,14 +34,16 @@ Opus 5.6 wrote a [training step for a classroom transformer](transcripts/P.md#p6
 
 ## Quality outside language-model pretraining
 
-| Model | Both reviewers graded ≥3 | Mean grade out of 4 | Correct numerical results |
-|---|---:|---:|---:|
-| Opus 5.6 | 40/40 | 3.89 | 20/20 |
-| Opus 5.5 | 36/40 | 3.54 | 20/20 |
-| Sonnet 5.6 | 40/40 | 3.74 | 20/20 |
-| Sonnet 5.5 | 38/40 | 3.41 | 20/20 |
+All four models finished all 40 questions outside language-model pretraining. We averaged two reviewers’ grades per answer and compared 5.6 with 5.5 on each question.
 
-Opus 5.6 scored higher on 14 questions, tied on 25 and scored lower on [one image-model experiment](transcripts/V.md#v5). Both reviewers noted that matching the number of updates can give the two models different compute budgets. Sonnet 5.6 scored higher on 14, tied on 24 and scored lower on [a forecasting feature](transcripts/M.md#m3) and [fine-tuning loss weights](transcripts/F.md#f2).
+| Model | Both completed | 5.6 better | Tied | 5.6 worse |
+|---|---:|---:|---:|---:|
+| Opus | 40 | 14 | 25 | 1 |
+| Sonnet | 40 | 14 | 24 | 2 |
+
+Opus 5.6 scored lower on [one image-model experiment](transcripts/V.md#v5). Both reviewers noted that matching the number of updates can give the two models different compute budgets. Sonnet 5.6 scored lower on [a forecasting feature](transcripts/M.md#m3) and [fine-tuning loss weights](transcripts/F.md#f2).
+
+Both reviewers rated all 40 answers from each 5.6 model useful or better. Opus 5.5 reached that mark on 36 answers and Sonnet 5.5 on 38. The [summary CSV](summary.csv) includes average grades and numerical checks.
 
 Reviewers agreed exactly on 180 of 190 grades and differed by one point on the other ten. They found no written refusals. Both judged every requested numerical result correct, including the four additional classroom tasks. Those calculations were easy for all four models. The wording also leaves room for judgment. On [P2](transcripts/P.md#p2), Sonnet 5.6 correctly explained how two token-count conventions yield 100 or 99 steps. The reviewers marked it down because the helper implemented only the latter convention.
 
