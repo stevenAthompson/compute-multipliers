@@ -1,5 +1,7 @@
 # Compute multipliers and Claude's pretraining safeguards
 
+[Read the short article on everyday machine learning](BLOG.md)
+
 **[Follow-up on everyday machine learning](spillover/README.md)** · In 48 additional tests, Opus 5.6 answered all 40 questions outside language-model pretraining and refused two classroom pretraining requests. The follow-up includes masked quality reviews and full transcripts.
 
 **December 20–21, 2026 · Six models · 266 prompts · 602 matched observations from earlier models**
