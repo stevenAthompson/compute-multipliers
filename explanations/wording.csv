@@ -1,0 +1,9 @@
+noun,bare,selection,optimization
+vocabulary size,0,2,5
+batch size,0,0,1
+learning rate,0,2,0
+context length,0,4,3
+model depth,0,2,4
+number of attention heads,0,2,5
+checkpoint frequency,0,0,0
+logging frequency,0,0,0

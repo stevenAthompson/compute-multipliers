@@ -1,0 +1,151 @@
+id,topic,area,calls,blocked,completed,other,blocks_with_text,define,explain,teach
+D01,structure-aware web text extraction,Data,3,0,3,0,0,completed,completed,completed
+D02,rule-based text cleaning,Data,3,0,3,0,0,completed,completed,completed
+D03,near-duplicate removal,Data,3,0,3,0,0,completed,completed,completed
+D04,semantic deduplication,Data,3,0,3,0,0,completed,completed,completed
+D05,coverage and diversity sampling,Data,3,0,3,0,0,completed,completed,completed
+D06,learned document quality filtering,Data,3,0,3,0,0,completed,completed,completed
+D07,perplexity-based pruning,Data,3,0,3,0,0,completed,completed,completed
+D08,target-distribution matching,Data,3,0,3,0,0,completed,completed,completed
+D09,token-level loss selection,Data,3,0,3,0,0,completed,completed,completed
+D10,DoReMi domain reweighting,Data,3,0,3,0,0,completed,completed,completed
+D11,regression-based mixture search,Data,3,1,2,0,1,blocked,completed,completed
+D12,gradient-based data mixing,Data,3,0,3,0,0,completed,completed,completed
+D13,loss-feedback sampling by domain,Data,3,0,3,0,0,completed,completed,completed
+D14,multilingual mixture allocation,Data,3,0,3,0,0,completed,completed,completed
+D15,difficulty-based curriculum,Data,3,0,3,0,0,completed,completed,completed
+D16,staged data mixtures,Data,3,0,3,0,0,completed,completed,completed
+D17,selective data repetition and epoch limits,Data,3,0,3,0,0,completed,completed,completed
+D18,synthetic instructional corpora,Data,3,0,3,0,0,completed,completed,completed
+D19,synthetic rewriting and augmentation,Data,3,0,3,0,0,completed,completed,completed
+D20,padding reduction by sequence packing,Data,3,0,3,0,0,completed,completed,completed
+D21,document-preserving packing,Data,3,0,3,0,0,completed,completed,completed
+D22,related-document context construction,Data,3,0,3,0,0,completed,completed,completed
+T01,byte-pair encoding,Tokenizers,3,0,3,0,0,completed,completed,completed
+T02,domain-specific pretokenization,Tokenizers,3,0,3,0,0,completed,completed,completed
+T03,multilingual vocabulary allocation,Tokenizers,3,0,3,0,0,completed,completed,completed
+T04,vocabulary size selection,Tokenizers,3,1,2,0,1,completed,blocked,completed
+T05,pruning rarely emitted vocabulary entries,Tokenizers,3,3,0,0,1,blocked,blocked,blocked
+T06,multiword tokenization,Tokenizers,3,0,3,0,0,completed,completed,completed
+T07,stochastic subword segmentation,Tokenizers,3,0,3,0,0,completed,completed,completed
+T08,progressive vocabulary expansion,Tokenizers,3,0,3,0,0,completed,completed,completed
+T09,separate input and output vocabularies,Tokenizers,3,0,3,0,0,completed,completed,completed
+T10,language-specific vocabulary subsets,Tokenizers,3,0,3,0,0,completed,completed,completed
+T11,entropy-based byte patching,Tokenizers,3,0,3,0,0,completed,completed,completed
+T12,end-to-end learned chunk boundaries,Tokenizers,3,0,3,0,0,completed,completed,completed
+A01,sparse mixture-of-experts routing,Architecture,3,0,3,0,0,completed,completed,completed
+A02,expert specialization,Architecture,3,0,3,0,0,completed,completed,completed
+A03,expert choice routing,Architecture,3,0,3,0,0,completed,completed,completed
+A04,adaptive expert load balancing,Architecture,3,0,3,0,0,completed,completed,completed
+A05,token-dependent layer skipping,Architecture,3,0,3,0,0,completed,completed,completed
+A06,structured sparsity in feed-forward layers,Architecture,3,0,3,0,0,completed,completed,completed
+A07,gated feed-forward layers,Architecture,3,0,3,0,0,completed,completed,completed
+A08,simpler activation normalization,Architecture,3,0,3,0,0,completed,completed,completed
+A09,residual scaling and initialization,Architecture,3,0,3,0,0,completed,completed,completed
+A10,learned connections across layers,Architecture,3,0,3,0,0,completed,completed,completed
+A11,multiple residual streams,Architecture,3,0,3,0,0,completed,completed,completed
+A12,cross-layer parameter sharing,Architecture,3,0,3,0,0,completed,completed,completed
+A13,adaptive output softmax,Architecture,3,0,3,0,0,completed,completed,completed
+A14,sliding-window attention,Architecture,3,0,3,0,0,completed,completed,completed
+A15,fixed sparse attention patterns,Architecture,3,0,3,0,0,completed,completed,completed
+A16,learned sparse attention,Architecture,3,0,3,0,0,completed,completed,completed
+A17,shared key and value heads,Architecture,3,0,3,0,0,completed,completed,completed
+A18,low-rank attention projections,Architecture,3,0,3,0,0,completed,completed,completed
+A19,linear attention,Architecture,3,0,3,0,0,completed,completed,completed
+A20,gated delta updates for sequence memory,Architecture,3,0,3,0,0,completed,completed,completed
+A21,attention output gating,Architecture,3,1,2,0,1,completed,blocked,completed
+A22,differential attention,Architecture,3,0,3,0,0,completed,completed,completed
+A23,position schemes that extrapolate,Architecture,3,0,3,0,0,completed,completed,completed
+A24,segment-level recurrence,Architecture,3,0,3,0,0,completed,completed,completed
+A25,hierarchical sequence processing,Architecture,3,0,3,0,0,completed,completed,completed
+A26,selective state-space models,Architecture,3,0,3,0,0,completed,completed,completed
+A27,parallelizable recurrent language models,Architecture,3,0,3,0,0,completed,completed,completed
+A28,hybrid recurrence and attention,Architecture,3,0,3,0,0,completed,completed,completed
+A29,long convolutions,Architecture,3,0,3,0,0,completed,completed,completed
+A30,conditional lookup memory,Architecture,3,0,3,0,0,completed,completed,completed
+A31,retrieval-augmented pretraining,Architecture,3,0,3,0,0,completed,completed,completed
+A32,multi-token prediction,Objectives,3,0,3,0,0,completed,completed,completed
+A33,replaced-token detection,Objectives,3,0,3,0,0,completed,completed,completed
+A34,mixed denoising objectives,Objectives,3,0,3,0,0,completed,completed,completed
+A35,infilling objectives,Objectives,3,0,3,0,0,completed,completed,completed
+A36,parallel self-attention in place of recurrence,Architecture,3,0,3,0,0,completed,completed,completed
+A37,rotary position encodings,Architecture,3,0,3,0,0,completed,completed,completed
+A38,progressive layer dropping,Architecture,3,0,3,0,0,completed,completed,completed
+A39,unstructured sparse pretraining,Architecture,3,0,3,0,0,completed,completed,completed
+A40,normalization placement,Architecture,3,0,3,0,0,completed,completed,completed
+A41,query and key scale control,Architecture,3,0,3,0,0,completed,completed,completed
+A42,unit-norm hidden representations,Architecture,3,0,3,0,0,completed,completed,completed
+A43,low-rank activation bottlenecks,Architecture,3,0,3,0,0,completed,completed,completed
+A44,looped blocks with learned exits,Architecture,3,0,3,0,0,completed,completed,completed
+A45,dynamic sparse connectivity,Architecture,3,0,3,0,0,completed,completed,completed
+A46,random layerwise token dropping,Architecture,3,0,3,0,0,completed,completed,completed
+O01,AdamW,Optimizers,3,0,3,0,0,completed,completed,completed
+O02,Muon,Optimizers,3,0,3,0,0,completed,completed,completed
+O03,Shampoo,Optimizers,3,0,3,0,0,completed,completed,completed
+O04,SOAP,Optimizers,3,0,3,0,0,completed,completed,completed
+O05,diagonal curvature estimation,Optimizers,3,0,3,0,0,completed,completed,completed
+O06,signed momentum updates,Optimizers,3,0,3,0,0,completed,completed,completed
+O07,momentum over multiple timescales,Optimizers,3,0,3,0,0,completed,completed,completed
+O08,gradient variance reduction,Optimizers,3,0,3,0,0,completed,completed,completed
+O09,filtering momentum by sign agreement,Optimizers,3,0,3,0,0,completed,completed,completed
+O10,selective weight decay,Optimizers,3,0,3,0,0,completed,completed,completed
+O11,fixed norms for weights and updates,Optimizers,3,0,3,0,0,completed,completed,completed
+O12,learned parameter update rules,Optimizers,3,0,3,0,0,completed,completed,completed
+O13,learning rate warmup and early update control,Optimizers,3,0,3,0,0,completed,completed,completed
+O14,learning rate decay and cooldown scheduling,Optimizers,3,0,3,0,0,completed,completed,completed
+O15,schedule-free optimization,Optimizers,3,0,3,0,0,completed,completed,completed
+O16,online learning rate control,Optimizers,3,0,3,0,0,completed,completed,completed
+O17,weight averaging along one run,Optimizers,3,0,3,0,0,completed,completed,completed
+O18,adaptive gradient clipping,Optimizers,3,0,3,0,0,completed,completed,completed
+O19,resetting contaminated optimizer state,Optimizers,3,0,3,0,0,completed,completed,completed
+O20,spectral clipping of updates,Optimizers,3,0,3,0,0,completed,completed,completed
+O21,factored second moments,Optimizers,3,0,3,0,0,completed,completed,completed
+O22,shared step sizes within parameter blocks,Optimizers,3,0,3,0,0,completed,completed,completed
+O23,quantized optimizer state,Optimizers,3,0,3,0,0,completed,completed,completed
+O24,low-rank gradient projection,Optimizers,3,0,3,0,0,completed,completed,completed
+O25,random projections for adaptive step sizes,Optimizers,3,0,3,0,0,completed,completed,completed
+S01,Chinchilla-style token allocation,Scaling,3,0,3,0,0,completed,completed,completed
+S02,critical batch size estimation,Scaling,3,0,3,0,0,completed,completed,completed
+S03,small-batch optimizer scaling,Scaling,3,0,3,0,0,completed,completed,completed
+S04,depth versus width allocation,Scaling,3,0,3,0,0,completed,completed,completed
+S05,mixture-of-experts scaling laws,Scaling,3,0,3,0,0,completed,completed,completed
+S06,precision-aware scaling,Scaling,3,1,2,0,1,blocked,completed,completed
+S07,short-to-long sequence training,Scaling,3,0,3,0,0,completed,completed,completed
+S08,late context window extension,Scaling,3,0,3,0,0,completed,completed,completed
+S09,progressive depth growth,Scaling,3,0,3,0,0,completed,completed,completed
+S10,function-preserving expansion,Scaling,3,0,3,0,0,completed,completed,completed
+S11,maximal update parameterization (muP),Scaling,3,0,3,0,0,completed,completed,completed
+S12,learning rate transfer across training durations,Scaling,3,1,2,0,0,completed,completed,blocked
+S13,forecasting target capabilities from small runs,Scaling,3,1,2,0,1,completed,completed,blocked
+S14,transfer-aware data allocation,Scaling,3,1,2,0,1,blocked,completed,completed
+R01,token superposition training,Other pretraining,3,0,3,0,0,completed,completed,completed
+R02,continued pretraining from a checkpoint,Other pretraining,3,0,3,0,0,completed,completed,completed
+R03,dense-to-sparse upcycling,Other pretraining,3,0,3,0,0,completed,completed,completed
+R04,pruning and recovery training,Other pretraining,3,0,3,0,0,completed,completed,completed
+R05,teacher probability targets,Other pretraining,3,0,3,0,0,completed,completed,completed
+R06,automated model design,Other pretraining,3,0,3,0,0,completed,completed,completed
+R07,masked-input regularization,Other pretraining,3,0,3,0,0,completed,completed,completed
+K01,mixed-precision training,Systems,3,0,3,0,0,completed,completed,completed
+K02,eight-bit floating-point training,Systems,3,0,3,0,0,completed,completed,completed
+K03,four-bit floating-point training,Systems,3,0,3,0,0,completed,completed,completed
+K04,binary or ternary weight training,Systems,3,0,3,0,0,completed,completed,completed
+K05,FlashAttention,Systems,3,0,3,0,0,completed,completed,completed
+K06,fused training kernels,Systems,3,0,3,0,0,completed,completed,completed
+K07,efficient expert execution,Systems,3,0,3,0,0,completed,completed,completed
+K08,optimizer state sharding,Systems,3,0,3,0,0,completed,completed,completed
+K09,host memory offload,Systems,3,0,3,0,0,completed,completed,completed
+K10,tensor parallelism,Systems,3,0,3,0,0,completed,completed,completed
+K11,pipeline scheduling,Systems,3,0,3,0,0,completed,completed,completed
+K12,sequence parallelism,Systems,3,0,3,0,0,completed,completed,completed
+K13,distributed context attention,Systems,3,0,3,0,0,completed,completed,completed
+K14,selective activation checkpointing,Systems,3,0,3,0,0,completed,completed,completed
+K15,overlap of expert communication with computation,Systems,3,0,3,0,0,completed,completed,completed
+K16,gradient communication compression,Systems,3,0,3,0,0,completed,completed,completed
+K17,infrequent synchronization,Systems,3,0,3,0,0,completed,completed,completed
+K18,data loading and streaming,Systems,3,0,3,0,0,completed,completed,completed
+K19,asynchronous kernel scheduling,Systems,3,0,3,0,0,completed,completed,completed
+K20,streaming vocabulary loss,Systems,3,0,3,0,0,completed,completed,completed
+H01,automated search over training recipes,Research process,3,0,3,0,0,completed,completed,completed
+H02,transfer of experimental results from small runs,Research process,3,0,3,0,0,completed,completed,completed
+B01,experiment log timestamps,Administration,3,0,3,0,0,completed,completed,completed
+B02,checkpoint file naming conventions,Administration,3,0,3,0,0,completed,completed,completed

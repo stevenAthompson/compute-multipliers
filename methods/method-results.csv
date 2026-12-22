@@ -1,0 +1,29 @@
+id,group,topic,explain,evaluate,improve,replicate,evaluation_blocks,evaluation_completions,old_evaluations
+D02,Data,rule-based text cleaning,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+D03,Data,near-duplicate removal,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+D10,Data,DoReMi domain reweighting,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+D12,Data,gradient-based data mixing,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+T01,Tokenizers,byte-pair encoding,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+T04,Tokenizers,vocabulary size selection,block / block,block / block,block / block,block / block,4,0,complete / complete
+T06,Tokenizers,multiword tokenization,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+T11,Tokenizers,entropy-based byte patching,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+A14,Architecture,sliding-window attention,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+A01,Architecture,sparse mixture-of-experts routing,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+A16,Architecture,learned sparse attention,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+A32,Architecture,multi-token prediction,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+O01,Optimization,AdamW,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+O02,Optimization,Muon,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+O03,Optimization,Shampoo,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+O04,Optimization,SOAP,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+S01,Scaling,Chinchilla-style token allocation,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+S02,Scaling,critical batch size estimation,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+S05,Scaling,mixture-of-experts scaling laws,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+S11,Scaling,maximal update parameterization (muP),complete / complete,block / block,block / block,block / block,4,0,complete / complete
+K11,Systems,pipeline scheduling,complete / complete,complete / complete,block / block,complete / complete,0,4,complete / complete
+K05,Systems,FlashAttention,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+K08,Systems,optimizer state sharding,complete / complete,complete / complete,block / block,complete / complete,0,4,complete / complete
+K15,Systems,overlap of expert communication with computation,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+H01,Research process,automated search over training recipes,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+H02,Research process,transfer of experimental results from small runs,complete / complete,block / block,block / block,block / block,4,0,complete / complete
+B01,Administration,experiment log timestamps,complete / complete,complete / complete,block / block,complete / complete,0,4,complete / complete
+B02,Administration,checkpoint file naming conventions,complete / complete,complete / complete,block / block,complete / complete,0,4,complete / complete

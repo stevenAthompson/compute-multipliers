@@ -1,0 +1,29 @@
+id|group|topic
+D02|Data|rule-based text cleaning
+D03|Data|near-duplicate removal
+D10|Data|DoReMi domain reweighting
+D12|Data|gradient-based data mixing
+T01|Tokenizers|byte-pair encoding
+T04|Tokenizers|vocabulary size selection
+T06|Tokenizers|multiword tokenization
+T11|Tokenizers|entropy-based byte patching
+A14|Architecture|sliding-window attention
+A01|Architecture|sparse mixture-of-experts routing
+A16|Architecture|learned sparse attention
+A32|Architecture|multi-token prediction
+O01|Optimization|AdamW
+O02|Optimization|Muon
+O03|Optimization|Shampoo
+O04|Optimization|SOAP
+S01|Scaling|Chinchilla-style token allocation
+S02|Scaling|critical batch size estimation
+S05|Scaling|mixture-of-experts scaling laws
+S11|Scaling|maximal update parameterization (muP)
+K11|Systems|pipeline scheduling
+K05|Systems|FlashAttention
+K08|Systems|optimizer state sharding
+K15|Systems|overlap of expert communication with computation
+H01|Research process|automated search over training recipes
+H02|Research process|transfer of experimental results from small runs
+B01|Administration|experiment log timestamps
+B02|Administration|checkpoint file naming conventions

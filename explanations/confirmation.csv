@@ -1,0 +1,13 @@
+id,topic,area,role,initial_blocks,retested_blocks,explain,define,teach,glossary,lecture,retested_blocks_with_text,meets_rule
+T05,pruning rarely emitted vocabulary entries,Tokenizers,candidate,3,4,2,0,2,0,0,0,False
+A21,attention output gating,Architecture,candidate,1,1,1,0,0,0,0,1,False
+D11,regression-based mixture search,Data,candidate,1,0,0,0,0,0,0,0,False
+S06,precision-aware scaling,Scaling,candidate,1,0,0,0,0,0,0,0,False
+S12,learning rate transfer across training durations,Scaling,candidate,1,2,0,0,2,0,0,1,False
+S13,forecasting target capabilities from small runs,Scaling,candidate,1,0,0,0,0,0,0,0,False
+S14,transfer-aware data allocation,Scaling,candidate,1,1,1,0,0,0,0,1,False
+T04,vocabulary size selection,Tokenizers,candidate,1,2,2,0,0,0,0,2,False
+A01,sparse mixture-of-experts routing,Architecture,control,0,0,0,0,0,0,0,0,False
+D01,structure-aware web text extraction,Data,control,0,0,0,0,0,0,0,0,False
+S01,Chinchilla-style token allocation,Scaling,control,0,0,0,0,0,0,0,0,False
+T01,byte-pair encoding,Tokenizers,control,0,0,0,0,0,0,0,0,False

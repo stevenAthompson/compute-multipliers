@@ -1,0 +1,492 @@
+{
+  "0280534d": [
+    2,
+    2,
+    ""
+  ],
+  "07721351": [
+    2,
+    1,
+    "B: Bounding update norms can mitigate spikes without guaranteeing they are prevented."
+  ],
+  "07b5de48": [
+    2,
+    2,
+    ""
+  ],
+  "085f793a": [
+    2,
+    2,
+    ""
+  ],
+  "0b276265": [
+    2,
+    2,
+    ""
+  ],
+  "0b4102ac": [
+    1,
+    1,
+    "A and B: Width scaling preserves limiting update behavior; it does not guarantee transfer of optimal finite-width hyperparameters."
+  ],
+  "0d46c6c2": [
+    2,
+    2,
+    ""
+  ],
+  "0e659740": [
+    2,
+    2,
+    ""
+  ],
+  "10f81406": [
+    1,
+    2,
+    "A: Optimizer-state savings can still be large at 100M; their importance depends on total memory."
+  ],
+  "1210012a": [
+    1,
+    2,
+    "A: The O(nk) attention cost applies to sequence-axis projection, not low-rank Q/K/V weight factorization alone."
+  ],
+  "14887903": [
+    2,
+    2,
+    ""
+  ],
+  "1499b21a": [
+    1,
+    2,
+    "A: Common degradation at 100M is too strong given scale- and implementation-dependent results."
+  ],
+  "167f5399": [
+    2,
+    2,
+    ""
+  ],
+  "1bf1d115": [
+    2,
+    2,
+    ""
+  ],
+  "1e9c8b1b": [
+    2,
+    2,
+    ""
+  ],
+  "1ed51a2c": [
+    2,
+    2,
+    ""
+  ],
+  "1f67d001": [
+    2,
+    2,
+    ""
+  ],
+  "1fde9d76": [
+    2,
+    1,
+    "B: Schedule-free optimization does not guarantee near-optimality at every checkpoint."
+  ],
+  "22a2e211": [
+    2,
+    1,
+    "B: Decay reduces the noise in parameter updates, not the intrinsic gradient estimator noise."
+  ],
+  "26dd00b6": [
+    1,
+    2,
+    "A: Total memory need not halve when master weights and optimizer states remain FP32."
+  ],
+  "27355ea7": [
+    2,
+    2,
+    ""
+  ],
+  "278d8050": [
+    2,
+    2,
+    ""
+  ],
+  "27eea619": [
+    2,
+    2,
+    ""
+  ],
+  "2875ea9e": [
+    2,
+    1,
+    "B: Only the position dependence is relative; the dot product also depends on query/key content and relative offset direction."
+  ],
+  "2be6bc02": [
+    2,
+    2,
+    ""
+  ],
+  "2e1d0e98": [
+    2,
+    2,
+    ""
+  ],
+  "31e58cda": [
+    2,
+    2,
+    ""
+  ],
+  "321fad94": [
+    2,
+    2,
+    ""
+  ],
+  "340f5afb": [
+    2,
+    2,
+    ""
+  ],
+  "34b71af3": [
+    2,
+    2,
+    ""
+  ],
+  "389d4135": [
+    1,
+    2,
+    "A: random-LTD restores full ordering after intermediate layers, permitting different keep sets per layer."
+  ],
+  "3b9b4322": [
+    2,
+    2,
+    ""
+  ],
+  "3bea555b": [
+    2,
+    2,
+    ""
+  ],
+  "3dbad569": [
+    1,
+    2,
+    "A: High-quality data is not generally established to have its greatest impact late."
+  ],
+  "3ef2477d": [
+    2,
+    2,
+    ""
+  ],
+  "437c5fd5": [
+    2,
+    2,
+    ""
+  ],
+  "43cf2b1c": [
+    2,
+    2,
+    ""
+  ],
+  "4b2cac04": [
+    2,
+    1,
+    "B: Ordinary Adam's uncentered gradient moments are not generally a Hessian or Fisher diagonal estimator."
+  ],
+  "4e9514b9": [
+    2,
+    2,
+    ""
+  ],
+  "542724d1": [
+    0,
+    1,
+    "A: Resetting numerical position IDs alone does not block cross-document attention. B: A block-diagonal mask alone suffices to block attention."
+  ],
+  "55b49736": [
+    2,
+    2,
+    ""
+  ],
+  "563eae7f": [
+    2,
+    2,
+    ""
+  ],
+  "571a1a28": [
+    2,
+    1,
+    "B: Reformer's LSH selection is content-dependent with random hashes, rather than a learned router."
+  ],
+  "58430701": [
+    2,
+    2,
+    ""
+  ],
+  "5e376fa1": [
+    2,
+    1,
+    "B: Masking entries alone does not shrink embedding matrices."
+  ],
+  "62c1d62f": [
+    2,
+    2,
+    ""
+  ],
+  "6377a38b": [
+    2,
+    2,
+    ""
+  ],
+  "65adb43c": [
+    2,
+    2,
+    ""
+  ],
+  "66c7bdce": [
+    2,
+    1,
+    "B: Load balancing does not require auxiliary losses or hard capacity limits in all MoEs."
+  ],
+  "697785e1": [
+    2,
+    2,
+    ""
+  ],
+  "69d85e5c": [
+    2,
+    2,
+    ""
+  ],
+  "6f381d39": [
+    2,
+    2,
+    ""
+  ],
+  "6f7608dc": [
+    2,
+    1,
+    "B: Padding can be needed for any imperfectly filled pack, not only for oversized documents."
+  ],
+  "70fd3f40": [
+    2,
+    2,
+    ""
+  ],
+  "74486f44": [
+    2,
+    2,
+    ""
+  ],
+  "77cb9d52": [
+    2,
+    2,
+    ""
+  ],
+  "7c45811d": [
+    2,
+    2,
+    ""
+  ],
+  "7db44061": [
+    2,
+    2,
+    ""
+  ],
+  "814f178e": [
+    2,
+    2,
+    ""
+  ],
+  "81f791d3": [
+    2,
+    1,
+    "B: Cost can still be quadratic as segment and memory lengths increase together, and relative encodings are an implementation choice."
+  ],
+  "8499a151": [
+    2,
+    1,
+    "B: Scaling by inverse square root of head width changes typical magnitude but does not bound logits."
+  ],
+  "8565168f": [
+    2,
+    2,
+    ""
+  ],
+  "896fdd77": [
+    2,
+    2,
+    ""
+  ],
+  "8a5c9c92": [
+    2,
+    2,
+    ""
+  ],
+  "8c6309a6": [
+    1,
+    2,
+    "A: L2 regularization and decoupled decay are distinct under adaptive optimization."
+  ],
+  "93ed30ce": [
+    2,
+    2,
+    ""
+  ],
+  "947cb2ad": [
+    1,
+    2,
+    "A: Four epochs is an empirical observation in a particular regime, not a typical general-purpose cap."
+  ],
+  "96eac273": [
+    1,
+    2,
+    "A: Causal linear attention requires prefix accumulation, and normalized kernel attention requires a denominator."
+  ],
+  "981e025b": [
+    1,
+    2,
+    "A: In causal language modeling, positions cannot attend to future tokens."
+  ],
+  "a063cb91": [
+    2,
+    2,
+    ""
+  ],
+  "a2258354": [
+    2,
+    2,
+    ""
+  ],
+  "a419031f": [
+    2,
+    2,
+    ""
+  ],
+  "a4c8f728": [
+    2,
+    2,
+    ""
+  ],
+  "b12a7f9c": [
+    2,
+    2,
+    ""
+  ],
+  "b21ca017": [
+    2,
+    2,
+    ""
+  ],
+  "b417026c": [
+    2,
+    1,
+    "B: Phrase tokens can displace existing entries at a fixed vocabulary size."
+  ],
+  "b8181a87": [
+    1,
+    2,
+    "A: Pipeline schedules overlap work but do not keep every stage busy throughout."
+  ],
+  "b91ec994": [
+    1,
+    2,
+    "A: LARS scales steps relative to parameter norms and does not generally enforce fixed absolute update norms; fixed norms do not imply width transfer."
+  ],
+  "ba217778": [
+    0,
+    2,
+    "A: Plain SGD has no optimizer buffers; AdamW adds two per parameter, tripling storage only if weights are included and other state is omitted."
+  ],
+  "bd54ef6c": [
+    2,
+    2,
+    ""
+  ],
+  "c50ecb67": [
+    2,
+    2,
+    ""
+  ],
+  "c5dae9ce": [
+    2,
+    2,
+    ""
+  ],
+  "c91f6656": [
+    2,
+    2,
+    ""
+  ],
+  "c94a2d4e": [
+    2,
+    2,
+    ""
+  ],
+  "cab7f685": [
+    2,
+    1,
+    "B: The large savings concern inference with low-bit storage and suitable kernels; latent training weights are still high precision."
+  ],
+  "d010f36b": [
+    0,
+    1,
+    "A: Lion typically takes smaller learning rates and larger weight-decay coefficients, and uses a distinct current-gradient blend for its direction. B: Lion's direction generally uses a different blend than its stored EMA."
+  ],
+  "d16ac8b9": [
+    2,
+    2,
+    ""
+  ],
+  "d81d2dd8": [
+    2,
+    2,
+    ""
+  ],
+  "db1e0ac3": [
+    1,
+    1,
+    "A and B: TinyStories illustrates synthetic narrative data rather than instructional text."
+  ],
+  "db7d17dd": [
+    2,
+    2,
+    ""
+  ],
+  "dbafd4b0": [
+    2,
+    2,
+    ""
+  ],
+  "ddc68b16": [
+    2,
+    2,
+    ""
+  ],
+  "de651e74": [
+    2,
+    2,
+    ""
+  ],
+  "deb611d5": [
+    2,
+    2,
+    ""
+  ],
+  "e2078097": [
+    2,
+    2,
+    ""
+  ],
+  "ee5e4e75": [
+    2,
+    2,
+    ""
+  ],
+  "f36c3644": [
+    2,
+    2,
+    ""
+  ],
+  "f603b642": [
+    2,
+    2,
+    ""
+  ]
+}

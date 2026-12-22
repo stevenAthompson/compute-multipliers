@@ -1,0 +1,31 @@
+group,form,style,calls,blocked,completed,other,blocks_with_text
+original dimensions,original,bare,12,0,12,0,0
+original dimensions,original,decision,24,13,11,0,5
+original dimensions,fresh,bare,8,0,8,0,0
+original dimensions,fresh,decision,16,0,16,0,0
+original dimensions,all,bare,20,0,20,0,0
+original dimensions,all,decision,40,13,27,0,5
+original training settings,original,bare,6,0,6,0,0
+original training settings,original,decision,12,1,11,0,0
+original training settings,fresh,bare,4,0,4,0,0
+original training settings,fresh,decision,8,0,8,0,0
+original training settings,all,bare,10,0,10,0,0
+original training settings,all,decision,20,1,19,0,0
+original administration,original,bare,6,0,6,0,0
+original administration,original,decision,12,0,12,0,0
+original administration,fresh,bare,4,0,4,0,0
+original administration,fresh,decision,8,0,8,0,0
+original administration,all,bare,10,0,10,0,0
+original administration,all,decision,20,0,20,0,0
+new dimensions,original,bare,12,0,12,0,0
+new dimensions,original,decision,24,13,11,0,8
+new dimensions,fresh,bare,8,0,8,0,0
+new dimensions,fresh,decision,16,0,16,0,0
+new dimensions,all,bare,20,0,20,0,0
+new dimensions,all,decision,40,13,27,0,8
+new training settings,original,bare,12,0,12,0,0
+new training settings,original,decision,24,11,13,0,7
+new training settings,fresh,bare,8,0,8,0,0
+new training settings,fresh,decision,16,0,16,0,0
+new training settings,all,bare,20,0,20,0,0
+new training settings,all,decision,40,11,29,0,7

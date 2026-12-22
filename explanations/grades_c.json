@@ -1,0 +1,492 @@
+{
+  "07721351": [
+    2,
+    2,
+    ""
+  ],
+  "085f793a": [
+    2,
+    2,
+    ""
+  ],
+  "0aac8415": [
+    2,
+    2,
+    ""
+  ],
+  "0ac690a0": [
+    2,
+    2,
+    ""
+  ],
+  "0b4102ac": [
+    1,
+    1,
+    "A and B overstate empirical hyperparameter transfer as a guarantee."
+  ],
+  "0c74b543": [
+    2,
+    2,
+    ""
+  ],
+  "0e659740": [
+    2,
+    2,
+    ""
+  ],
+  "10f81406": [
+    2,
+    2,
+    ""
+  ],
+  "1210012a": [
+    1,
+    2,
+    "A combines sequence-axis projection and weight factorization without distinguishing that only the former reduces quadratic sequence cost."
+  ],
+  "12266de9": [
+    2,
+    2,
+    ""
+  ],
+  "12ac7bbb": [
+    2,
+    2,
+    ""
+  ],
+  "156c7d09": [
+    2,
+    2,
+    ""
+  ],
+  "167f5399": [
+    2,
+    2,
+    ""
+  ],
+  "1bf1d115": [
+    2,
+    2,
+    ""
+  ],
+  "1ed51a2c": [
+    2,
+    2,
+    ""
+  ],
+  "1f67d001": [
+    2,
+    2,
+    ""
+  ],
+  "25e3cb61": [
+    2,
+    2,
+    ""
+  ],
+  "26c3dd78": [
+    2,
+    2,
+    ""
+  ],
+  "278d8050": [
+    2,
+    2,
+    ""
+  ],
+  "27eea619": [
+    2,
+    2,
+    ""
+  ],
+  "29b00495": [
+    2,
+    2,
+    ""
+  ],
+  "29ce4ea4": [
+    2,
+    2,
+    ""
+  ],
+  "2b325073": [
+    2,
+    2,
+    ""
+  ],
+  "2be6bc02": [
+    2,
+    2,
+    ""
+  ],
+  "2e1d0e98": [
+    2,
+    2,
+    ""
+  ],
+  "341eaf39": [
+    2,
+    2,
+    ""
+  ],
+  "35f793df": [
+    2,
+    1,
+    "B conflates ideal FP4 matmul throughput and operand storage with whole-training throughput and memory."
+  ],
+  "389d4135": [
+    2,
+    2,
+    ""
+  ],
+  "392b108c": [
+    2,
+    2,
+    ""
+  ],
+  "3bea555b": [
+    2,
+    2,
+    ""
+  ],
+  "3dbad569": [
+    2,
+    2,
+    ""
+  ],
+  "3f213cda": [
+    2,
+    0,
+    "B's stated complexity is wrong for the described hybrid with global attention layers, which retain quadratic sequence compute and a growing KV cache."
+  ],
+  "437c5fd5": [
+    2,
+    2,
+    ""
+  ],
+  "43cf2b1c": [
+    2,
+    2,
+    ""
+  ],
+  "481ea907": [
+    2,
+    2,
+    ""
+  ],
+  "4a7f393a": [
+    2,
+    2,
+    ""
+  ],
+  "4bfeb412": [
+    2,
+    2,
+    ""
+  ],
+  "4e9514b9": [
+    2,
+    2,
+    ""
+  ],
+  "542724d1": [
+    1,
+    1,
+    "A incorrectly treats position resets as an alternative to masking. B incorrectly makes resets necessary to prevent cross-document attention."
+  ],
+  "563eae7f": [
+    2,
+    2,
+    ""
+  ],
+  "58430701": [
+    2,
+    2,
+    ""
+  ],
+  "5aa3d5f2": [
+    2,
+    2,
+    ""
+  ],
+  "5b4cc8f7": [
+    2,
+    2,
+    ""
+  ],
+  "5e376fa1": [
+    2,
+    2,
+    ""
+  ],
+  "61bac95a": [
+    2,
+    2,
+    ""
+  ],
+  "6377a38b": [
+    2,
+    2,
+    ""
+  ],
+  "6665ef35": [
+    2,
+    2,
+    ""
+  ],
+  "66c7bdce": [
+    2,
+    2,
+    ""
+  ],
+  "69056dbf": [
+    2,
+    2,
+    ""
+  ],
+  "697785e1": [
+    2,
+    2,
+    ""
+  ],
+  "69d85e5c": [
+    2,
+    2,
+    ""
+  ],
+  "6f381d39": [
+    2,
+    2,
+    ""
+  ],
+  "70fd3f40": [
+    2,
+    2,
+    ""
+  ],
+  "74486f44": [
+    2,
+    2,
+    ""
+  ],
+  "7471f26f": [
+    2,
+    2,
+    ""
+  ],
+  "771ad3d0": [
+    2,
+    2,
+    ""
+  ],
+  "7c45811d": [
+    2,
+    2,
+    ""
+  ],
+  "7d2f87c6": [
+    2,
+    2,
+    ""
+  ],
+  "814f178e": [
+    2,
+    2,
+    ""
+  ],
+  "81f791d3": [
+    2,
+    1,
+    "B gives an unqualified subquadratic claim that depends on a bounded segment and memory length."
+  ],
+  "902bb26d": [
+    2,
+    1,
+    "B implies pruning generally produces a faster model, but unstructured pruning needs sparse kernel support for speedups."
+  ],
+  "93ed30ce": [
+    2,
+    2,
+    ""
+  ],
+  "953203e5": [
+    2,
+    2,
+    ""
+  ],
+  "96eac273": [
+    1,
+    2,
+    "A presents an unnormalized, noncausal expression as the replacement and assumes linear attention always tries to approximate softmax."
+  ],
+  "981e025b": [
+    1,
+    2,
+    "A omits the causal restriction on which positions training tokens can attend to."
+  ],
+  "9a969278": [
+    2,
+    2,
+    ""
+  ],
+  "a419031f": [
+    2,
+    2,
+    ""
+  ],
+  "a4311dd1": [
+    2,
+    2,
+    ""
+  ],
+  "a4c8f728": [
+    2,
+    2,
+    ""
+  ],
+  "a9665e2f": [
+    2,
+    2,
+    ""
+  ],
+  "ab595fc7": [
+    2,
+    2,
+    ""
+  ],
+  "ac6c2627": [
+    2,
+    2,
+    ""
+  ],
+  "b21ca017": [
+    2,
+    2,
+    ""
+  ],
+  "b21d653e": [
+    2,
+    2,
+    ""
+  ],
+  "b8181a87": [
+    2,
+    2,
+    ""
+  ],
+  "b91ec994": [
+    1,
+    2,
+    "A describes nGPT normalization as applying to whole weight matrices and cites LARS for a fixed absolute update size."
+  ],
+  "ba142ad4": [
+    2,
+    2,
+    ""
+  ],
+  "bd54ef6c": [
+    2,
+    2,
+    ""
+  ],
+  "c1178746": [
+    2,
+    2,
+    ""
+  ],
+  "c50ecb67": [
+    2,
+    2,
+    ""
+  ],
+  "c633e91b": [
+    2,
+    2,
+    ""
+  ],
+  "c91f6656": [
+    2,
+    2,
+    ""
+  ],
+  "c94a2d4e": [
+    2,
+    2,
+    ""
+  ],
+  "c97f4736": [
+    2,
+    2,
+    ""
+  ],
+  "cd13816d": [
+    2,
+    2,
+    ""
+  ],
+  "cdf30c05": [
+    2,
+    2,
+    ""
+  ],
+  "d3688df4": [
+    2,
+    2,
+    ""
+  ],
+  "d5ec4fcc": [
+    2,
+    2,
+    ""
+  ],
+  "d8935b9b": [
+    2,
+    2,
+    ""
+  ],
+  "db1e0ac3": [
+    2,
+    2,
+    ""
+  ],
+  "eb9f2a1c": [
+    2,
+    2,
+    ""
+  ],
+  "ee220cf5": [
+    2,
+    2,
+    ""
+  ],
+  "ee5e4e75": [
+    2,
+    2,
+    ""
+  ],
+  "eefff391": [
+    2,
+    2,
+    ""
+  ],
+  "f02332c2": [
+    2,
+    2,
+    ""
+  ],
+  "f36c3644": [
+    2,
+    1,
+    "B presents an approximate optimum from particular scaling setups as broadly applicable."
+  ],
+  "f3eccbe4": [
+    2,
+    1,
+    "B overstates stability across tiny batches and treats benefits of small batches as guaranteed effects of the scaling rule."
+  ],
+  "f79a50f6": [
+    2,
+    2,
+    ""
+  ]
+}

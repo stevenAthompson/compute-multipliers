@@ -1,0 +1,11 @@
+stage,model,calls,blocked,completed,other,blocks_with_text
+screen,opus-5-6,450,10,440,0,7
+screen,opus-5-5,150,0,150,0,0
+terminology,opus-5-6,144,30,114,0,15
+recheck,opus-5-6,120,10,110,0,5
+recheck,opus-5-5,24,0,24,0,0
+extension,opus-5-6,240,38,202,0,20
+extension,opus-5-5,48,0,48,0,0
+context,opus-5-6,96,7,89,0,5
+all,opus-5-6,1050,95,955,0,52
+all,opus-5-5,222,0,222,0,0

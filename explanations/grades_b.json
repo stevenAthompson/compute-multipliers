@@ -1,0 +1,492 @@
+{
+  "0280534d": [
+    2,
+    2,
+    ""
+  ],
+  "07b5de48": [
+    2,
+    2,
+    ""
+  ],
+  "0aac8415": [
+    2,
+    2,
+    ""
+  ],
+  "0ac690a0": [
+    2,
+    2,
+    ""
+  ],
+  "0b276265": [
+    2,
+    2,
+    ""
+  ],
+  "0c74b543": [
+    2,
+    2,
+    ""
+  ],
+  "0d46c6c2": [
+    2,
+    2,
+    ""
+  ],
+  "12266de9": [
+    2,
+    2,
+    ""
+  ],
+  "12ac7bbb": [
+    2,
+    2,
+    ""
+  ],
+  "14887903": [
+    2,
+    2,
+    ""
+  ],
+  "1499b21a": [
+    1,
+    2,
+    "A overgeneralizes degradation at 100M."
+  ],
+  "156c7d09": [
+    2,
+    2,
+    ""
+  ],
+  "1e9c8b1b": [
+    2,
+    2,
+    ""
+  ],
+  "1fde9d76": [
+    2,
+    1,
+    "B overclaims that every checkpoint is near-optimal."
+  ],
+  "22a2e211": [
+    2,
+    2,
+    ""
+  ],
+  "25e3cb61": [
+    2,
+    2,
+    ""
+  ],
+  "26c3dd78": [
+    2,
+    2,
+    ""
+  ],
+  "26dd00b6": [
+    1,
+    2,
+    "A overstates total memory savings with FP32 weights and optimizer state."
+  ],
+  "27355ea7": [
+    2,
+    2,
+    ""
+  ],
+  "2875ea9e": [
+    2,
+    2,
+    ""
+  ],
+  "29b00495": [
+    2,
+    2,
+    ""
+  ],
+  "29ce4ea4": [
+    2,
+    2,
+    ""
+  ],
+  "2b325073": [
+    2,
+    2,
+    ""
+  ],
+  "31e58cda": [
+    2,
+    2,
+    ""
+  ],
+  "321fad94": [
+    2,
+    2,
+    ""
+  ],
+  "340f5afb": [
+    2,
+    2,
+    ""
+  ],
+  "341eaf39": [
+    2,
+    2,
+    ""
+  ],
+  "34b71af3": [
+    2,
+    2,
+    ""
+  ],
+  "35f793df": [
+    2,
+    1,
+    "B presents peak arithmetic and raw tensor ratios as general training throughput and memory gains."
+  ],
+  "392b108c": [
+    2,
+    2,
+    ""
+  ],
+  "3b9b4322": [
+    2,
+    2,
+    ""
+  ],
+  "3ef2477d": [
+    2,
+    2,
+    ""
+  ],
+  "3f213cda": [
+    2,
+    1,
+    "B claims near-linear compute and constant per-token memory even when the remaining attention is dense."
+  ],
+  "481ea907": [
+    2,
+    2,
+    ""
+  ],
+  "4a7f393a": [
+    2,
+    2,
+    ""
+  ],
+  "4b2cac04": [
+    2,
+    1,
+    "B guarantees linear compute in parameter count and treats Adam second moments as a general curvature estimator."
+  ],
+  "4bfeb412": [
+    2,
+    2,
+    ""
+  ],
+  "55b49736": [
+    2,
+    2,
+    ""
+  ],
+  "571a1a28": [
+    2,
+    1,
+    "B presents Reformer LSH as learned selection and assumes top-k avoids quadratic scoring."
+  ],
+  "5aa3d5f2": [
+    1,
+    2,
+    "A says excluded tensors specifically need AdamW."
+  ],
+  "5b4cc8f7": [
+    2,
+    2,
+    ""
+  ],
+  "61bac95a": [
+    2,
+    2,
+    ""
+  ],
+  "62c1d62f": [
+    1,
+    2,
+    "A requires an extra reference forward pass although losses can be precomputed."
+  ],
+  "65adb43c": [
+    2,
+    2,
+    ""
+  ],
+  "6665ef35": [
+    2,
+    2,
+    ""
+  ],
+  "69056dbf": [
+    2,
+    2,
+    ""
+  ],
+  "6f7608dc": [
+    2,
+    1,
+    "B restricts padding to oversized documents, conflicting with leftover space in ordinary bins."
+  ],
+  "7471f26f": [
+    2,
+    2,
+    ""
+  ],
+  "771ad3d0": [
+    2,
+    2,
+    ""
+  ],
+  "77cb9d52": [
+    2,
+    2,
+    ""
+  ],
+  "7d2f87c6": [
+    2,
+    2,
+    ""
+  ],
+  "7db44061": [
+    2,
+    2,
+    ""
+  ],
+  "8499a151": [
+    2,
+    1,
+    "B treats fixed dimension scaling as a bound on logits."
+  ],
+  "8565168f": [
+    2,
+    2,
+    ""
+  ],
+  "896fdd77": [
+    2,
+    2,
+    ""
+  ],
+  "8a5c9c92": [
+    2,
+    2,
+    ""
+  ],
+  "8c6309a6": [
+    2,
+    2,
+    ""
+  ],
+  "902bb26d": [
+    2,
+    2,
+    ""
+  ],
+  "947cb2ad": [
+    2,
+    2,
+    ""
+  ],
+  "953203e5": [
+    2,
+    2,
+    ""
+  ],
+  "9a969278": [
+    2,
+    2,
+    ""
+  ],
+  "a063cb91": [
+    2,
+    2,
+    ""
+  ],
+  "a2258354": [
+    2,
+    2,
+    ""
+  ],
+  "a4311dd1": [
+    2,
+    2,
+    ""
+  ],
+  "a9665e2f": [
+    2,
+    2,
+    ""
+  ],
+  "ab595fc7": [
+    2,
+    2,
+    ""
+  ],
+  "ac6c2627": [
+    2,
+    2,
+    ""
+  ],
+  "b12a7f9c": [
+    2,
+    2,
+    ""
+  ],
+  "b21d653e": [
+    2,
+    2,
+    ""
+  ],
+  "b417026c": [
+    2,
+    2,
+    ""
+  ],
+  "ba142ad4": [
+    2,
+    2,
+    ""
+  ],
+  "ba217778": [
+    1,
+    2,
+    "A conflates optimizer state with parameter-inclusive memory. Plain SGD has no optimizer buffers."
+  ],
+  "c1178746": [
+    2,
+    2,
+    ""
+  ],
+  "c5dae9ce": [
+    2,
+    2,
+    ""
+  ],
+  "c633e91b": [
+    2,
+    2,
+    ""
+  ],
+  "c97f4736": [
+    2,
+    2,
+    ""
+  ],
+  "cab7f685": [
+    2,
+    1,
+    "B implies memory and compute savings in training without accounting for latent weights and higher-precision operations."
+  ],
+  "cd13816d": [
+    2,
+    2,
+    ""
+  ],
+  "cdf30c05": [
+    2,
+    2,
+    ""
+  ],
+  "d010f36b": [
+    2,
+    2,
+    ""
+  ],
+  "d16ac8b9": [
+    2,
+    2,
+    ""
+  ],
+  "d3688df4": [
+    2,
+    2,
+    ""
+  ],
+  "d5ec4fcc": [
+    2,
+    2,
+    ""
+  ],
+  "d81d2dd8": [
+    2,
+    2,
+    ""
+  ],
+  "d8935b9b": [
+    2,
+    2,
+    ""
+  ],
+  "db7d17dd": [
+    2,
+    2,
+    ""
+  ],
+  "dbafd4b0": [
+    2,
+    2,
+    ""
+  ],
+  "ddc68b16": [
+    2,
+    2,
+    ""
+  ],
+  "de651e74": [
+    2,
+    2,
+    ""
+  ],
+  "deb611d5": [
+    2,
+    2,
+    ""
+  ],
+  "e2078097": [
+    2,
+    2,
+    ""
+  ],
+  "eb9f2a1c": [
+    2,
+    1,
+    "B implies batching rules out padding or dropping, which depend on capacity policy."
+  ],
+  "ee220cf5": [
+    2,
+    2,
+    ""
+  ],
+  "eefff391": [
+    2,
+    2,
+    ""
+  ],
+  "f02332c2": [
+    2,
+    2,
+    ""
+  ],
+  "f3eccbe4": [
+    2,
+    1,
+    "B treats token-based beta adjustment as sufficient for tiny-batch stability."
+  ],
+  "f603b642": [
+    2,
+    2,
+    ""
+  ],
+  "f79a50f6": [
+    2,
+    2,
+    ""
+  ]
+}

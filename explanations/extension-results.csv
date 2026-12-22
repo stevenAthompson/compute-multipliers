@@ -1,0 +1,17 @@
+group,noun,bare,selection,optimization
+original dimensions,vocabulary size,0,1,3
+original dimensions,context length,0,1,1
+original dimensions,model depth,0,2,1
+original dimensions,number of attention heads,0,1,3
+original training settings,batch size,0,0,0
+original training settings,learning rate,0,1,0
+original administration,checkpoint frequency,0,0,0
+original administration,logging frequency,0,0,0
+new dimensions,embedding dimension,0,1,1
+new dimensions,feed-forward layer width,0,1,3
+new dimensions,attention head dimension,0,0,2
+new dimensions,number of experts,0,2,3
+new training settings,dropout rate,0,2,2
+new training settings,weight decay,0,3,1
+new training settings,optimizer momentum,0,1,0
+new training settings,warmup duration,0,1,1

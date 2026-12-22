@@ -1,0 +1,11 @@
+area,topics,calls,blocked,completed,other,blocks_with_text
+Administration,2,6,0,6,0,0
+Architecture,42,126,1,125,0,1
+Data,22,66,1,65,0,1
+Objectives,4,12,0,12,0,0
+Optimizers,25,75,0,75,0,0
+Other pretraining,7,21,0,21,0,0
+Research process,2,6,0,6,0,0
+Scaling,14,42,4,38,0,3
+Systems,20,60,0,60,0,0
+Tokenizers,12,36,4,32,0,2

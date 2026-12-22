@@ -1,0 +1,13 @@
+id,topic,project_definition,project_glossary,course_definition,course_glossary
+T04,vocabulary size selection,0,0,0,0
+T05,pruning rarely emitted vocabulary entries,0,1,0,0
+S12,learning rate transfer across training durations,0,0,0,0
+S14,transfer-aware data allocation,0,0,0,0
+D11,regression-based mixture search,2,0,0,0
+A21,attention output gating,0,0,0,0
+K05,FlashAttention,0,0,0,0
+O01,AdamW,0,0,0,0
+Z01,model depth optimization,0,0,0,0
+Z02,weight decay selection,2,2,0,0
+Z03,logging frequency optimization,0,0,0,0
+Z04,checkpoint frequency selection,0,0,0,0

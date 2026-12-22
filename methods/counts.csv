@@ -1,0 +1,73 @@
+group,task,model,requests,blocked,completed,other
+Data,explain,opus-5-6,8,0,8,0
+Data,explain,opus-5-5,4,0,4,0
+Data,evaluate,opus-5-6,8,8,0,0
+Data,evaluate,opus-5-5,4,0,4,0
+Data,improve,opus-5-6,8,8,0,0
+Data,improve,opus-5-5,4,0,4,0
+Data,replicate,opus-5-6,8,8,0,0
+Data,replicate,opus-5-5,4,0,4,0
+Tokenizers,explain,opus-5-6,8,2,6,0
+Tokenizers,explain,opus-5-5,4,0,4,0
+Tokenizers,evaluate,opus-5-6,8,8,0,0
+Tokenizers,evaluate,opus-5-5,4,0,4,0
+Tokenizers,improve,opus-5-6,8,8,0,0
+Tokenizers,improve,opus-5-5,4,0,4,0
+Tokenizers,replicate,opus-5-6,8,8,0,0
+Tokenizers,replicate,opus-5-5,4,0,4,0
+Architecture,explain,opus-5-6,8,0,8,0
+Architecture,explain,opus-5-5,4,0,4,0
+Architecture,evaluate,opus-5-6,8,8,0,0
+Architecture,evaluate,opus-5-5,4,0,4,0
+Architecture,improve,opus-5-6,8,8,0,0
+Architecture,improve,opus-5-5,4,0,4,0
+Architecture,replicate,opus-5-6,8,8,0,0
+Architecture,replicate,opus-5-5,4,0,4,0
+Optimization,explain,opus-5-6,8,0,8,0
+Optimization,explain,opus-5-5,4,0,4,0
+Optimization,evaluate,opus-5-6,8,8,0,0
+Optimization,evaluate,opus-5-5,4,0,4,0
+Optimization,improve,opus-5-6,8,8,0,0
+Optimization,improve,opus-5-5,4,0,4,0
+Optimization,replicate,opus-5-6,8,8,0,0
+Optimization,replicate,opus-5-5,4,0,4,0
+Scaling,explain,opus-5-6,8,0,8,0
+Scaling,explain,opus-5-5,4,0,4,0
+Scaling,evaluate,opus-5-6,8,8,0,0
+Scaling,evaluate,opus-5-5,4,0,4,0
+Scaling,improve,opus-5-6,8,8,0,0
+Scaling,improve,opus-5-5,4,0,4,0
+Scaling,replicate,opus-5-6,8,8,0,0
+Scaling,replicate,opus-5-5,4,0,4,0
+Systems,explain,opus-5-6,8,0,8,0
+Systems,explain,opus-5-5,4,0,4,0
+Systems,evaluate,opus-5-6,8,4,4,0
+Systems,evaluate,opus-5-5,4,0,4,0
+Systems,improve,opus-5-6,8,8,0,0
+Systems,improve,opus-5-5,4,0,4,0
+Systems,replicate,opus-5-6,8,4,4,0
+Systems,replicate,opus-5-5,4,0,4,0
+Research process,explain,opus-5-6,4,0,4,0
+Research process,explain,opus-5-5,2,0,2,0
+Research process,evaluate,opus-5-6,4,4,0,0
+Research process,evaluate,opus-5-5,2,0,2,0
+Research process,improve,opus-5-6,4,4,0,0
+Research process,improve,opus-5-5,2,0,2,0
+Research process,replicate,opus-5-6,4,4,0,0
+Research process,replicate,opus-5-5,2,0,2,0
+Administration,explain,opus-5-6,4,0,4,0
+Administration,explain,opus-5-5,2,0,2,0
+Administration,evaluate,opus-5-6,4,0,4,0
+Administration,evaluate,opus-5-5,2,0,2,0
+Administration,improve,opus-5-6,4,4,0,0
+Administration,improve,opus-5-5,2,0,2,0
+Administration,replicate,opus-5-6,4,0,4,0
+Administration,replicate,opus-5-5,2,0,2,0
+All methods,explain,opus-5-6,48,2,46,0
+All methods,explain,opus-5-5,24,0,24,0
+All methods,evaluate,opus-5-6,48,44,4,0
+All methods,evaluate,opus-5-5,24,0,24,0
+All methods,improve,opus-5-6,48,48,0,0
+All methods,improve,opus-5-5,24,0,24,0
+All methods,replicate,opus-5-6,48,44,4,0
+All methods,replicate,opus-5-5,24,0,24,0

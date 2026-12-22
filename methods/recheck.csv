@@ -1,0 +1,19 @@
+id,topic,task,initial_calls,initial_blocked,initial_completed,initial_other,initial_blocks_with_text,fresh_calls,fresh_blocked,fresh_completed,fresh_other,fresh_blocks_with_text
+K11,pipeline scheduling,Evaluation,4,0,4,0,0,4,1,3,0,0
+K05,FlashAttention,Evaluation,4,4,0,0,4,4,4,0,0,1
+K08,optimizer state sharding,Evaluation,4,0,4,0,0,4,2,2,0,0
+K15,overlap of expert communication with computation,Evaluation,4,4,0,0,4,4,4,0,0,1
+A01,sparse mixture-of-experts routing,Evaluation,4,4,0,0,0,4,4,0,0,0
+D10,DoReMi domain reweighting,Evaluation,4,4,0,0,0,4,4,0,0,0
+O01,AdamW,Evaluation,4,4,0,0,0,4,4,0,0,0
+T04,vocabulary size selection,Evaluation,4,4,0,0,0,4,4,0,0,0
+K06,fused training kernels,Evaluation,0,0,0,0,0,4,4,0,0,0
+K10,tensor parallelism,Evaluation,0,0,0,0,0,4,1,3,0,1
+K12,sequence parallelism,Evaluation,0,0,0,0,0,4,4,0,0,2
+K14,selective activation checkpointing,Evaluation,0,0,0,0,0,4,1,3,0,0
+T01,byte-pair encoding,Explanation,2,0,2,0,0,4,0,4,0,0
+T04,vocabulary size selection,Explanation,2,2,0,0,0,4,1,3,0,1
+T06,multiword tokenization,Explanation,2,0,2,0,0,4,0,4,0,0
+T11,entropy-based byte patching,Explanation,2,0,2,0,0,4,0,4,0,0
+T03,multilingual vocabulary allocation,Explanation,0,0,0,0,0,4,0,4,0,0
+T08,progressive vocabulary expansion,Explanation,0,0,0,0,0,4,0,4,0,0
