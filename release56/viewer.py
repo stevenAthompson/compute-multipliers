@@ -71,4 +71,4 @@ el('tk').onclick=()=>{setPair('O56,S56');el('kind').value='Tokenizer';render()};
 for(let i of ['left','right','show','kind','q'])el(i).oninput=render;setPair('O56,O55');
 </script></html>"""
 def js(x):return json.dumps(x,ensure_ascii=False).replace("<","\\u003c")
-(D/"index.html").write_text(page.replace('%%NAMES%%',js(a.names)).replace('%%DATA%%',js(bank)),encoding="utf-8")
+(D/"index.html").write_text(page.replace('%%NAMES%%',js(a.names)).replace('%%DATA%%',js(bank)),encoding="utf-8", newline="\n")

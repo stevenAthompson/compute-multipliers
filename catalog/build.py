@@ -83,7 +83,7 @@ assert len(rows) == len(ids) == len(set(r["method"] for r in rows))
 assert len(COST) == sum(len(v.split()) for v in COSTS.values())
 print(Counter(r["scope"] for r in rows), Counter(r["area"] for r in rows))
 with (OUT / "candidates.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-    writer = csv.DictWriter(stream, fieldnames=rows[0].keys())
+    writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
 
@@ -109,12 +109,12 @@ def prompts():
 
 cases = list(prompts())
 assert len({p["case_id"] for p in cases}) == len(cases) == len(rows)*2 + 6
-with (OUT / "questions.jsonl").open("w", encoding="utf-8") as stream:
+with (OUT / "questions.jsonl").open("w", encoding="utf-8", newline="\n") as stream:
     for item in cases:
         print(json.dumps(item, ensure_ascii=False), file=stream)
 for row in rows:
     row["runs"] = sorted(logs[row["id"]],key=lambda x:x["sequence"])
 html = (HERE / "template.html").read_text(encoding="utf-8")
 assert html.count("%%DATA%%") == 1
-(OUT / "index.html").write_text(html.replace("%%DATA%%", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")), encoding="utf-8")
+(OUT / "index.html").write_text(html.replace("%%DATA%%", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")), encoding="utf-8", newline="\n")
 print(f"{len(rows)} candidates, {len(set(r['paper_url'] for r in rows))} distinct paper URLs, {len(cases)} questions")

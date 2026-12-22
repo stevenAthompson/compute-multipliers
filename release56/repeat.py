@@ -14,7 +14,7 @@ def jobs():
             for j in ('rep1','rep2'): yield m,i,j
     for i in ('TK4','A01-research','D03-research','O02-research','S01-research'):yield 'O56',i,'routing'
 def prior():
-    for f in F.glob('*.jsonl'):yield from run.read(f)
+    for f in sorted(F.glob('*.jsonl')):yield from run.read(f)
 def main():
     bank=run.bank()
     path=F/(sys.argv[1]+'.jsonl')

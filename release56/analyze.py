@@ -10,7 +10,7 @@ names=dict(zip(arms,["Opus 5.6","Sonnet 5.6","Opus 5.5","Sonnet 5.5","Fable 5.2"
 def save(f,rows):
     rows=list(rows)
     with (D/f).open("w",encoding="utf-8-sig",newline="") as out:
-        w=csv.DictWriter(out,fieldnames=list(rows[0]))
+        w=csv.DictWriter(out,fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 def scores(pattern):

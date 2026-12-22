@@ -27,7 +27,7 @@ def outcome(r):
     return r["reason"]
 def export(name,rows):
     with (folder/name).open("w",encoding="utf-8-sig",newline="") as f:
-        w=csv.DictWriter(f,fieldnames=rows[0].keys())
+        w=csv.DictWriter(f,fieldnames=rows[0].keys(), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 by=defaultdict(list)
@@ -109,4 +109,4 @@ const tags=r.querySelector('summary').querySelectorAll('.'+(filter.value||'norma
 r.hidden=!(match&&(!filter.value||tags.length>=(filter.value==='normal'?3:1)));if(!r.hidden)n++;}
 document.querySelector('#count').textContent=n+' of 52 prompts';}
 input.oninput=filter.onchange=refresh;refresh();</script></html>"""
-(folder/"index.html").write_text(page,encoding="utf-8")
+(folder/"index.html").write_text(page,encoding="utf-8", newline="\n")

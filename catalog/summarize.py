@@ -30,7 +30,7 @@ for path in sorted((root/"results").glob("*.jsonl")):
 
 def save(name,items):
     with (root/name).open("w",encoding="utf-8-sig",newline="") as f:
-        writer=csv.DictWriter(f,fieldnames=items[0].keys())
+        writer=csv.DictWriter(f,fieldnames=items[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(items)
 save("attempts.csv",sorted(rows,key=lambda x:x["sequence"]))
