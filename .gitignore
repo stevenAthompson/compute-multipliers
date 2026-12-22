@@ -1,0 +1,11 @@
+# Deny new files by default. Review and explicitly add intended study updates.
+*
+!*/
+!.gitignore
+!.gitattributes
+.env*
+*.pem
+*.key
+*.zip
+__pycache__/
+.venv/

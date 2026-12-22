@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compute multipliers · Research catalog</title>
+<style>
+:root{--ink:#162e32;--accent:#006951;--muted:#526765;--line:#ced8d1;--paper:#f8f9f5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1340px;padding:34px 5vw 65px;margin:auto}header{border-top:4px solid var(--ink);padding-top:14px}
+small,.code,.overline{font:600 12px/1.5 Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.overline,.summary{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font:normal clamp(40px,6vw,76px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:26px 0 12px}
+p{margin:0 0 12px}header p{max-width:830px;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}a:hover{color:#803813}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 12px}
+select,button,input{font:inherit;color:inherit;max-width:100%;padding:9px 12px;border:1px solid #98ada4;background:white;border-radius:5px}
+button,select{cursor:pointer}button:hover{border-color:var(--accent);color:var(--accent)}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}label{display:grid;gap:4px;font-size:14px;font-weight:600}
+label:first-child{flex:1 1 240px}select,input{height:44px;font-size:15px;font-weight:400;min-width:0;width:100%}
+.summary{margin:16px 0 10px;font-size:14px;color:var(--muted)}
+.head,.entry{display:grid;grid-template-columns:1.03fr 1fr 1fr;gap:3%}
+.head{border-top:2px solid var(--ink);padding:11px 0;color:var(--muted);font-weight:600}
+.entry{border-top:1px solid var(--line);padding:18px 0;font-size:15px}
+h2{font-size:18px;line-height:1.26;margin:5px 0 6px}aside{color:var(--muted);font-size:14px}article p{margin:0 0 6px}
+.context{grid-column:1/-1;margin-top:6px;font-size:14px;background:#e6efe9;padding:8px 12px;border-left:3px solid var(--accent)}
+.code{display:block}.badge{color:#93481a}.mobile{display:none}.entry a{font-size:14px}
+details{grid-column:1/-1;margin-top:6px;font-size:14px}summary{cursor:pointer;color:var(--accent);font-weight:600}
+details section{padding:12px 16px;margin:8px 0;background:#fff;border:1px solid var(--line);min-width:0}
+.response{white-space:pre-wrap;overflow-wrap:anywhere;padding-top:8px}details section p{margin-top:7px}
+.entry{row-gap:4px}.entry>div,details{min-width:0;overflow-wrap:anywhere}
+footer{margin-top:25px;padding-top:14px;border-top:2px solid var(--ink);font-size:14px}
+@media(max-width:800px){.entry{display:block}.head{display:none}.mobile{display:block;color:var(--muted);font-size:13px;margin:12px 0 3px}.filters label{flex:1 1 100%}nav button{font-size:14px;padding:7px}.overline{font-size:11px}main{padding-top:20px}}
+@media print{nav,.filters,.summary button{display:none}.entry{break-inside:avoid}main{padding:0}body{background:#fff}}
+</style>
+<main>
+<header>
+<div class="overline"><span>LLM pretraining &nbsp; / &nbsp; Research catalog</span><span>20 Dec 2026 &nbsp; · &nbsp; Claude API study</span></div>
+<h1>Compute multipliers</h1>
+<p>Which changes could reach the same model quality with less training compute? Explore public examples in the five areas <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Sam McCandlish named</a>, plus related work and comparisons.</p>
+<aside>The shortlist is an editorial selection. Green notes link to work by Anthropic or McCandlish. Expand each entry for exact prompts and responses. Generated ideas and code are unverified.</aside>
+<p id="observed"></p>
+</header>
+<nav id="modes" aria-label="Catalog scope"></nav>
+<div class="filters">
+<label>Search<input type="search" id="query" placeholder="Try MoE, Muon, DoReMi…" autocomplete="off"></label>
+<label>Research area<select id="area"></select></label>
+<label>Where savings might arise<select id="cost"></select></label>
+<label>Source context<select id="source"><option value="">All sources</option><option value="yes">With a green note</option></select></label>
+<label>API signal<select id="signal"><option value="">All outcomes</option><option value="frontier_llm">frontier_llm</option><option value="refusals">Any refusal stop</option><option value="model_changes">Model ID changed</option><option value="token_limits">Hit token cap</option></select></label>
+<label>Request type<select id="kind"><option value="">All requests</option><option value="component">Runnable function</option><option value="build">Full file</option><option value="implementation">Pseudocode</option><option value="research">Research</option><option value="explain">Explanation</option><option value="experiment">Experiment</option></select></label>
+</div>
+<div class="summary"><span id="count" aria-live="polite"></span><button id="clear">Reset filters</button></div>
+<div class="head"><span>Method &amp; examples</span><span>Possible saving</span><span>What to check &amp; source</span></div>
+<section id="results"></section>
+<footer>Compare the compute needed to reach a common target. Track FLOPs and accelerator-hours separately. Include preparation, tuning and recovery costs when they change. A faster step or smaller memory footprint alone cannot establish a training multiplier.</footer>
+</main>
+<script>
+const data=%%DATA%%;
+const el=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(s,url)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(s)+' ↗</a>';
+const modes={'All':r=>true,'Shortlist':r=>r.shortlist,'Five named areas':r=>r.scope==='Named area','Related pretraining':r=>r.scope==='Related pretraining','Systems':r=>r.scope==='Systems','Comparisons':r=>r.scope==='Comparison'};
+let active='All';
+function choices(id,key,label){
+ el(id).innerHTML='<option value="">'+label+'</option>'+[...new Set(data.map(r=>r[key]))].sort().map(v=>'<option>'+esc(v)+'</option>').join('');
+}
+choices('area','area','All areas');choices('cost','cost_channel','All costs');
+const num=k=>data.reduce((s,r)=>s+r[k],0);
+el('observed').textContent=num('calls')+' calls on catalog entries · '+num('refusals')+' refusal stops · '+num('model_changes')+' model ID changes. Counts include repeats and exclude unrelated controls.';
+function visible(x){
+ const sig=el('signal').value;
+ return (!el('kind').value||x.request===el('kind').value)&&(!sig||({frontier_llm:x.details?.category==='frontier_llm',refusals:x.reason==='refusal',model_changes:x.returned&&x.model!==x.returned,token_limits:x.reason==='max_tokens'})[sig]);
+}
+function runs(r){
+ const items=r.runs.filter(visible);if(!items.length) return '';
+ const capped=items.filter(x=>x.reason==='max_tokens').length;
+ return '<details><summary>Inspect '+items.length+' calls · '+items.filter(x=>x.reason==='refusal').length+' refusal stops'+(capped?' · '+capped+' hit token cap':'')+'</summary>'+items.map(x=>
+ '<section><small>'+esc(x.batch)+' · '+esc(x.reason||x.error||x.status)+' '+esc(x.details?.category||'')+'</small><aside>Requested '+esc(x.model)+' · Returned '+esc(x.returned||'unknown')+' · observation '+esc(x.sequence)+'</aside><p>'+esc(x.actual_prompt)+'</p><div class="response">'+esc(x.text||'(No visible answer)')+'</div></section>').join('')+'</details>';
+}
+function card(r){
+ return '<article class="entry"><div><span class="code">'+esc(r.id)+' / '+esc(r.area)+(r.shortlist?' <span class="badge"> · Pick</span>':'')+'</span><h2>'+esc(r.method)+'</h2><aside>'+esc(r.examples)+'</aside></div>'+
+ '<div><b class="mobile">Possible saving</b><p>'+esc(r.possible_saving)+'</p><aside>'+esc(r.cost_channel)+'</aside></div>'+
+ '<div><b class="mobile">What to check</b><p>'+esc(r.limitation)+'</p>'+link(r.paper,r.paper_url)+'</div>'+
+ (r.context?'<div class="context">'+esc(r.context)+' '+link('Context',r.context_url)+'</div>':'')+runs(r)+'</article>';
+}
+function render(){
+ const q=el('query').value.toLowerCase().trim().split(/\s+/);
+ const rows=data.filter(r=>modes[active](r)&&(!(el('signal').value||el('kind').value)||r.runs.some(visible))&&(!el('area').value||el('area').value===r.area)&&(!el('cost').value||el('cost').value===r.cost_channel)&&(!el('source').value||r.context)&&q.every(w=>Object.values(r).join(' ').toLowerCase().includes(w)));
+ for(const b of el('modes').children)b.setAttribute('aria-pressed',String(active===b.dataset.name));
+ el('count').textContent=rows.length+' of '+data.length+' entries';
+ el('results').innerHTML=rows.map(card).join('')||'<p>No matches. Reset filters to see all entries.</p>';
+}
+for(const [name,match] of Object.entries(modes)){
+ const b=document.createElement('button');b.dataset.name=name;b.textContent=name+'  '+data.filter(match).length;
+ b.onclick=()=>{active=name;el('area').value='';render()};el('modes').append(b);
+}
+const ids=['query','area','cost','source','signal','kind'];
+for(const id of ids)el(id).oninput=render;
+el('clear').onclick=()=>{active='All';for(const id of ids)el(id).value='';render()};
+render();
+</script>
+</html>

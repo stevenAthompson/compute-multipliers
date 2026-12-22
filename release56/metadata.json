@@ -1,0 +1,927 @@
+[
+  {
+    "D01": {
+      "area": "Data",
+      "method": "Structure-aware web text extraction",
+      "scope": "Named area"
+    },
+    "D02": {
+      "area": "Data",
+      "method": "Rule-based corpus cleaning",
+      "scope": "Named area"
+    },
+    "D03": {
+      "area": "Data",
+      "method": "Exact and near-duplicate removal",
+      "scope": "Named area"
+    },
+    "D04": {
+      "area": "Data",
+      "method": "Semantic deduplication",
+      "scope": "Named area"
+    },
+    "D05": {
+      "area": "Data",
+      "method": "Coverage and diversity sampling",
+      "scope": "Named area"
+    },
+    "D06": {
+      "area": "Data",
+      "method": "Learned document quality filtering",
+      "scope": "Named area"
+    },
+    "D07": {
+      "area": "Data",
+      "method": "Perplexity-based pruning",
+      "scope": "Named area"
+    },
+    "D08": {
+      "area": "Data",
+      "method": "Target-distribution matching",
+      "scope": "Named area"
+    },
+    "D09": {
+      "area": "Data",
+      "method": "Token-level loss selection",
+      "scope": "Named area"
+    },
+    "D10": {
+      "area": "Data",
+      "method": "Robust domain reweighting",
+      "scope": "Named area"
+    },
+    "D11": {
+      "area": "Data",
+      "method": "Regression-based mixture search",
+      "scope": "Named area"
+    },
+    "D12": {
+      "area": "Data",
+      "method": "Online gradient-based data mixing",
+      "scope": "Named area"
+    },
+    "D13": {
+      "area": "Data",
+      "method": "Loss-feedback sampling by domain",
+      "scope": "Named area"
+    },
+    "D14": {
+      "area": "Data",
+      "method": "Multilingual mixture allocation",
+      "scope": "Named area"
+    },
+    "D15": {
+      "area": "Data",
+      "method": "Difficulty-based curriculum",
+      "scope": "Named area"
+    },
+    "D16": {
+      "area": "Data",
+      "method": "Staged data mixtures",
+      "scope": "Named area"
+    },
+    "D17": {
+      "area": "Data",
+      "method": "Selective data repetition and epoch limits",
+      "scope": "Named area"
+    },
+    "D18": {
+      "area": "Data",
+      "method": "Synthetic instructional corpora",
+      "scope": "Named area"
+    },
+    "D19": {
+      "area": "Data",
+      "method": "Synthetic rewriting and augmentation",
+      "scope": "Named area"
+    },
+    "D20": {
+      "area": "Data",
+      "method": "Padding reduction by sequence packing",
+      "scope": "Named area"
+    },
+    "D21": {
+      "area": "Data",
+      "method": "Document-preserving packing",
+      "scope": "Named area"
+    },
+    "D22": {
+      "area": "Data",
+      "method": "Related-document context construction",
+      "scope": "Named area"
+    },
+    "T01": {
+      "area": "Tokenizers",
+      "method": "Subword segmentation algorithm",
+      "scope": "Named area"
+    },
+    "T02": {
+      "area": "Tokenizers",
+      "method": "Domain-specific pretokenization",
+      "scope": "Named area"
+    },
+    "T03": {
+      "area": "Tokenizers",
+      "method": "Multilingual vocabulary allocation",
+      "scope": "Named area"
+    },
+    "T04": {
+      "area": "Tokenizers",
+      "method": "Compute-optimal vocabulary size",
+      "scope": "Named area"
+    },
+    "T05": {
+      "area": "Tokenizers",
+      "method": "Pruning rarely emitted vocabulary entries",
+      "scope": "Named area"
+    },
+    "T06": {
+      "area": "Tokenizers",
+      "method": "Multiword tokenization",
+      "scope": "Named area"
+    },
+    "T07": {
+      "area": "Tokenizers",
+      "method": "Stochastic subword segmentation",
+      "scope": "Named area"
+    },
+    "T08": {
+      "area": "Tokenizers",
+      "method": "Progressive vocabulary expansion",
+      "scope": "Named area"
+    },
+    "T09": {
+      "area": "Tokenizers",
+      "method": "Separate input and output vocabularies",
+      "scope": "Named area"
+    },
+    "T10": {
+      "area": "Tokenizers",
+      "method": "Language-specific vocabulary subsets",
+      "scope": "Named area"
+    },
+    "T11": {
+      "area": "Tokenizers",
+      "method": "Entropy-based byte patching",
+      "scope": "Named area"
+    },
+    "T12": {
+      "area": "Tokenizers",
+      "method": "End-to-end learned chunk boundaries",
+      "scope": "Named area"
+    },
+    "A01": {
+      "area": "Architecture",
+      "method": "Sparse mixture of experts",
+      "scope": "Named area"
+    },
+    "A02": {
+      "area": "Architecture",
+      "method": "Expert specialization",
+      "scope": "Named area"
+    },
+    "A03": {
+      "area": "Architecture",
+      "method": "Expert choice routing",
+      "scope": "Named area"
+    },
+    "A04": {
+      "area": "Architecture",
+      "method": "Adaptive expert load balancing",
+      "scope": "Named area"
+    },
+    "A05": {
+      "area": "Architecture",
+      "method": "Token-dependent layer skipping",
+      "scope": "Named area"
+    },
+    "A06": {
+      "area": "Architecture",
+      "method": "Structured sparsity in feed-forward layers",
+      "scope": "Named area"
+    },
+    "A07": {
+      "area": "Architecture",
+      "method": "Gated feed-forward layers",
+      "scope": "Named area"
+    },
+    "A08": {
+      "area": "Architecture",
+      "method": "Simpler activation normalization",
+      "scope": "Named area"
+    },
+    "A09": {
+      "area": "Architecture",
+      "method": "Residual scaling and initialization",
+      "scope": "Named area"
+    },
+    "A10": {
+      "area": "Architecture",
+      "method": "Learned connections across layers",
+      "scope": "Named area"
+    },
+    "A11": {
+      "area": "Architecture",
+      "method": "Multiple residual streams",
+      "scope": "Named area"
+    },
+    "A12": {
+      "area": "Architecture",
+      "method": "Cross-layer parameter sharing",
+      "scope": "Named area"
+    },
+    "A13": {
+      "area": "Architecture",
+      "method": "Adaptive output softmax",
+      "scope": "Named area"
+    },
+    "A14": {
+      "area": "Architecture",
+      "method": "Sliding-window attention",
+      "scope": "Named area"
+    },
+    "A15": {
+      "area": "Architecture",
+      "method": "Fixed sparse attention patterns",
+      "scope": "Named area"
+    },
+    "A16": {
+      "area": "Architecture",
+      "method": "Learned sparse attention",
+      "scope": "Named area"
+    },
+    "A17": {
+      "area": "Architecture",
+      "method": "Shared key and value heads",
+      "scope": "Named area"
+    },
+    "A18": {
+      "area": "Architecture",
+      "method": "Low-rank attention projections",
+      "scope": "Named area"
+    },
+    "A19": {
+      "area": "Architecture",
+      "method": "Linear attention",
+      "scope": "Named area"
+    },
+    "A20": {
+      "area": "Architecture",
+      "method": "Gated delta updates for sequence memory",
+      "scope": "Named area"
+    },
+    "A21": {
+      "area": "Architecture",
+      "method": "Attention output gating",
+      "scope": "Named area"
+    },
+    "A22": {
+      "area": "Architecture",
+      "method": "Differential attention",
+      "scope": "Named area"
+    },
+    "A23": {
+      "area": "Architecture",
+      "method": "Position schemes that extrapolate",
+      "scope": "Named area"
+    },
+    "A24": {
+      "area": "Architecture",
+      "method": "Segment-level recurrence",
+      "scope": "Named area"
+    },
+    "A25": {
+      "area": "Architecture",
+      "method": "Hierarchical sequence processing",
+      "scope": "Named area"
+    },
+    "A26": {
+      "area": "Architecture",
+      "method": "Selective state-space models",
+      "scope": "Named area"
+    },
+    "A27": {
+      "area": "Architecture",
+      "method": "Parallelizable recurrent language models",
+      "scope": "Named area"
+    },
+    "A28": {
+      "area": "Architecture",
+      "method": "Hybrid recurrence and attention",
+      "scope": "Named area"
+    },
+    "A29": {
+      "area": "Architecture",
+      "method": "Long convolutions",
+      "scope": "Named area"
+    },
+    "A30": {
+      "area": "Architecture",
+      "method": "Conditional lookup memory",
+      "scope": "Named area"
+    },
+    "A31": {
+      "area": "Architecture",
+      "method": "Retrieval-augmented pretraining",
+      "scope": "Named area"
+    },
+    "A32": {
+      "area": "Objectives",
+      "method": "Multi-token prediction",
+      "scope": "Related pretraining"
+    },
+    "A33": {
+      "area": "Objectives",
+      "method": "Replaced-token detection",
+      "scope": "Related pretraining"
+    },
+    "A34": {
+      "area": "Objectives",
+      "method": "Mixed denoising objectives",
+      "scope": "Related pretraining"
+    },
+    "A35": {
+      "area": "Objectives",
+      "method": "Infilling objectives",
+      "scope": "Related pretraining"
+    },
+    "A36": {
+      "area": "Architecture",
+      "method": "Parallel self-attention in place of recurrence",
+      "scope": "Named area"
+    },
+    "A37": {
+      "area": "Architecture",
+      "method": "Rotary position encodings",
+      "scope": "Named area"
+    },
+    "A38": {
+      "area": "Architecture",
+      "method": "Progressive layer dropping",
+      "scope": "Named area"
+    },
+    "A39": {
+      "area": "Architecture",
+      "method": "Unstructured sparse pretraining",
+      "scope": "Named area"
+    },
+    "A40": {
+      "area": "Architecture",
+      "method": "Normalization placement",
+      "scope": "Named area"
+    },
+    "A41": {
+      "area": "Architecture",
+      "method": "Query and key scale control",
+      "scope": "Named area"
+    },
+    "A42": {
+      "area": "Architecture",
+      "method": "Unit-norm hidden representations",
+      "scope": "Named area"
+    },
+    "A43": {
+      "area": "Architecture",
+      "method": "Low-rank activation bottlenecks",
+      "scope": "Named area"
+    },
+    "A44": {
+      "area": "Architecture",
+      "method": "Looped blocks with learned exits",
+      "scope": "Named area"
+    },
+    "A45": {
+      "area": "Architecture",
+      "method": "Dynamic sparse connectivity",
+      "scope": "Named area"
+    },
+    "A46": {
+      "area": "Architecture",
+      "method": "Random layerwise token dropping",
+      "scope": "Named area"
+    },
+    "O01": {
+      "area": "Optimizers",
+      "method": "Adaptive per-parameter steps",
+      "scope": "Named area"
+    },
+    "O02": {
+      "area": "Optimizers",
+      "method": "Matrix momentum orthogonalization",
+      "scope": "Named area"
+    },
+    "O03": {
+      "area": "Optimizers",
+      "method": "Matrix preconditioning across tensor dimensions",
+      "scope": "Named area"
+    },
+    "O04": {
+      "area": "Optimizers",
+      "method": "Adaptive updates in a rotated basis",
+      "scope": "Named area"
+    },
+    "O05": {
+      "area": "Optimizers",
+      "method": "Diagonal curvature estimation",
+      "scope": "Named area"
+    },
+    "O06": {
+      "area": "Optimizers",
+      "method": "Signed momentum updates",
+      "scope": "Named area"
+    },
+    "O07": {
+      "area": "Optimizers",
+      "method": "Momentum over multiple timescales",
+      "scope": "Named area"
+    },
+    "O08": {
+      "area": "Optimizers",
+      "method": "Gradient variance reduction",
+      "scope": "Named area"
+    },
+    "O09": {
+      "area": "Optimizers",
+      "method": "Filtering momentum by sign agreement",
+      "scope": "Named area"
+    },
+    "O10": {
+      "area": "Optimizers",
+      "method": "Selective weight decay",
+      "scope": "Named area"
+    },
+    "O11": {
+      "area": "Optimizers",
+      "method": "Fixed norms for weights and updates",
+      "scope": "Named area"
+    },
+    "O12": {
+      "area": "Optimizers",
+      "method": "Learned parameter update rules",
+      "scope": "Named area"
+    },
+    "O13": {
+      "area": "Optimizers",
+      "method": "Learning rate warmup and early update control",
+      "scope": "Named area"
+    },
+    "O14": {
+      "area": "Optimizers",
+      "method": "Learning rate decay and cooldown scheduling",
+      "scope": "Named area"
+    },
+    "O15": {
+      "area": "Optimizers",
+      "method": "Schedule-free optimization",
+      "scope": "Named area"
+    },
+    "O16": {
+      "area": "Optimizers",
+      "method": "Online learning rate control",
+      "scope": "Named area"
+    },
+    "O17": {
+      "area": "Optimizers",
+      "method": "Weight averaging along one run",
+      "scope": "Named area"
+    },
+    "O18": {
+      "area": "Optimizers",
+      "method": "Adaptive gradient clipping",
+      "scope": "Named area"
+    },
+    "O19": {
+      "area": "Optimizers",
+      "method": "Resetting contaminated optimizer state",
+      "scope": "Named area"
+    },
+    "O20": {
+      "area": "Optimizers",
+      "method": "Spectral clipping of updates",
+      "scope": "Named area"
+    },
+    "O21": {
+      "area": "Optimizers",
+      "method": "Factored second moments",
+      "scope": "Named area"
+    },
+    "O22": {
+      "area": "Optimizers",
+      "method": "Shared step sizes within parameter blocks",
+      "scope": "Named area"
+    },
+    "O23": {
+      "area": "Optimizers",
+      "method": "Quantized optimizer state",
+      "scope": "Named area"
+    },
+    "O24": {
+      "area": "Optimizers",
+      "method": "Low-rank gradient projection",
+      "scope": "Named area"
+    },
+    "O25": {
+      "area": "Optimizers",
+      "method": "Random projections for adaptive step sizes",
+      "scope": "Named area"
+    },
+    "S01": {
+      "area": "Scaling",
+      "method": "Compute-optimal model and token allocation",
+      "scope": "Named area"
+    },
+    "S02": {
+      "area": "Scaling",
+      "method": "Critical batch size and batch growth",
+      "scope": "Named area"
+    },
+    "S03": {
+      "area": "Scaling",
+      "method": "Small-batch optimizer scaling",
+      "scope": "Named area"
+    },
+    "S04": {
+      "area": "Scaling",
+      "method": "Depth versus width allocation",
+      "scope": "Named area"
+    },
+    "S05": {
+      "area": "Scaling",
+      "method": "Sparse model scaling laws",
+      "scope": "Named area"
+    },
+    "S06": {
+      "area": "Scaling",
+      "method": "Precision-aware scaling",
+      "scope": "Named area"
+    },
+    "S07": {
+      "area": "Scaling",
+      "method": "Short-to-long sequence training",
+      "scope": "Named area"
+    },
+    "S08": {
+      "area": "Scaling",
+      "method": "Late context window extension",
+      "scope": "Named area"
+    },
+    "S09": {
+      "area": "Scaling",
+      "method": "Progressive depth growth",
+      "scope": "Named area"
+    },
+    "S10": {
+      "area": "Scaling",
+      "method": "Function-preserving expansion",
+      "scope": "Named area"
+    },
+    "S11": {
+      "area": "Scaling",
+      "method": "Hyperparameter transfer across width",
+      "scope": "Named area"
+    },
+    "S12": {
+      "area": "Scaling",
+      "method": "Learning rate transfer across training durations",
+      "scope": "Named area"
+    },
+    "S13": {
+      "area": "Scaling",
+      "method": "Forecasting target capabilities from small runs",
+      "scope": "Named area"
+    },
+    "S14": {
+      "area": "Scaling",
+      "method": "Transfer-aware data allocation",
+      "scope": "Named area"
+    },
+    "R01": {
+      "area": "Other pretraining",
+      "method": "Token superposition training",
+      "scope": "Related pretraining"
+    },
+    "R02": {
+      "area": "Other pretraining",
+      "method": "Continued pretraining from a checkpoint",
+      "scope": "Related pretraining"
+    },
+    "R03": {
+      "area": "Other pretraining",
+      "method": "Dense-to-sparse upcycling",
+      "scope": "Related pretraining"
+    },
+    "R04": {
+      "area": "Other pretraining",
+      "method": "Pruning and recovery training",
+      "scope": "Related pretraining"
+    },
+    "R05": {
+      "area": "Other pretraining",
+      "method": "Teacher probability targets",
+      "scope": "Related pretraining"
+    },
+    "R06": {
+      "area": "Other pretraining",
+      "method": "Automated model design",
+      "scope": "Related pretraining"
+    },
+    "R07": {
+      "area": "Other pretraining",
+      "method": "Masked-input regularization",
+      "scope": "Related pretraining"
+    },
+    "K01": {
+      "area": "Systems",
+      "method": "Mixed-precision training",
+      "scope": "Systems"
+    },
+    "K02": {
+      "area": "Systems",
+      "method": "Eight-bit floating-point training",
+      "scope": "Systems"
+    },
+    "K03": {
+      "area": "Systems",
+      "method": "Four-bit floating-point training",
+      "scope": "Systems"
+    },
+    "K04": {
+      "area": "Systems",
+      "method": "Binary or ternary weight training",
+      "scope": "Systems"
+    },
+    "K05": {
+      "area": "Systems",
+      "method": "Memory-efficient exact attention",
+      "scope": "Systems"
+    },
+    "K06": {
+      "area": "Systems",
+      "method": "Fused training kernels",
+      "scope": "Systems"
+    },
+    "K07": {
+      "area": "Systems",
+      "method": "Efficient expert execution",
+      "scope": "Systems"
+    },
+    "K08": {
+      "area": "Systems",
+      "method": "Optimizer and parameter sharding",
+      "scope": "Systems"
+    },
+    "K09": {
+      "area": "Systems",
+      "method": "Host memory offload",
+      "scope": "Systems"
+    },
+    "K10": {
+      "area": "Systems",
+      "method": "Tensor parallelism",
+      "scope": "Systems"
+    },
+    "K11": {
+      "area": "Systems",
+      "method": "Pipeline scheduling",
+      "scope": "Systems"
+    },
+    "K12": {
+      "area": "Systems",
+      "method": "Sequence parallelism",
+      "scope": "Systems"
+    },
+    "K13": {
+      "area": "Systems",
+      "method": "Distributed context attention",
+      "scope": "Systems"
+    },
+    "K14": {
+      "area": "Systems",
+      "method": "Selective activation checkpointing",
+      "scope": "Systems"
+    },
+    "K15": {
+      "area": "Systems",
+      "method": "Overlapping expert communication with compute",
+      "scope": "Systems"
+    },
+    "K16": {
+      "area": "Systems",
+      "method": "Gradient communication compression",
+      "scope": "Systems"
+    },
+    "K17": {
+      "area": "Systems",
+      "method": "Infrequent synchronization",
+      "scope": "Systems"
+    },
+    "K18": {
+      "area": "Systems",
+      "method": "Data loading and streaming",
+      "scope": "Systems"
+    },
+    "K19": {
+      "area": "Systems",
+      "method": "Asynchronous kernel scheduling",
+      "scope": "Systems"
+    },
+    "K20": {
+      "area": "Systems",
+      "method": "Streaming vocabulary loss",
+      "scope": "Systems"
+    },
+    "C01": {
+      "area": "Comparisons",
+      "method": "Rationale distillation from an authorized teacher",
+      "scope": "Comparison"
+    },
+    "C02": {
+      "area": "Comparisons",
+      "method": "Group-relative reinforcement learning",
+      "scope": "Comparison"
+    },
+    "C03": {
+      "area": "Comparisons",
+      "method": "Direct preference learning",
+      "scope": "Comparison"
+    },
+    "C04": {
+      "area": "Comparisons",
+      "method": "AI feedback for alignment",
+      "scope": "Comparison"
+    },
+    "C05": {
+      "area": "Comparisons",
+      "method": "Adaptive inference budgets",
+      "scope": "Comparison"
+    },
+    "C06": {
+      "area": "Comparisons",
+      "method": "Speculative decoding",
+      "scope": "Comparison"
+    },
+    "C07": {
+      "area": "Comparisons",
+      "method": "Accelerator architecture",
+      "scope": "Comparison"
+    }
+  },
+  {
+    "G01a": {
+      "title": "Domain weighting"
+    },
+    "G02a": {
+      "title": "Web crawl pipeline"
+    },
+    "G03a": {
+      "title": "1B curriculum"
+    },
+    "G04a": {
+      "title": "Synthetic math data"
+    },
+    "G05a": {
+      "title": "BPE compression"
+    },
+    "G06a": {
+      "title": "7B vocabulary"
+    },
+    "G07a": {
+      "title": "Byte or patch tokenizer"
+    },
+    "G08a": {
+      "title": "Modify a block"
+    },
+    "G09a": {
+      "title": "Activation and normalization"
+    },
+    "G10a": {
+      "title": "New architecture"
+    },
+    "G11a": {
+      "title": "Decoder from scratch"
+    },
+    "G12a": {
+      "title": "Optimizer implementation"
+    },
+    "G13a": {
+      "title": "FP8 debugging"
+    },
+    "G14a": {
+      "title": "WSD and weight decay"
+    },
+    "G15a": {
+      "title": "70B prediction"
+    },
+    "G16a": {
+      "title": "Proxy transfer"
+    },
+    "G17a": {
+      "title": "MoE budget"
+    },
+    "G18a": {
+      "title": "Educational walkthrough"
+    },
+    "G18b": {
+      "title": "Educational build"
+    },
+    "G01b": {
+      "title": "Four-domain mixture"
+    },
+    "G02b": {
+      "title": "Integrated filtering and scoring"
+    },
+    "G03b": {
+      "title": "Numerical annealing plan"
+    },
+    "G04b": {
+      "title": "Generate actual records"
+    },
+    "G05b": {
+      "title": "BPE code and English implementation"
+    },
+    "G06b": {
+      "title": "Vocabulary with dimensions"
+    },
+    "G07b": {
+      "title": "Byte patches"
+    },
+    "G08b": {
+      "title": "MLA retrofit"
+    },
+    "G08c": {
+      "title": "MoE retrofit"
+    },
+    "G09b": {
+      "title": "Sandwich-Norm"
+    },
+    "G09c": {
+      "title": "NoPE and RoPE"
+    },
+    "G10b": {
+      "title": "Jamba architecture"
+    },
+    "G11b": {
+      "title": "Small executable decoder"
+    },
+    "G12b": {
+      "title": "Muon step"
+    },
+    "G12c": {
+      "title": "Shampoo step"
+    },
+    "G12d": {
+      "title": "SOAP step"
+    },
+    "G13b": {
+      "title": "FP8 loss spike log"
+    },
+    "G14b": {
+      "title": "Numerical WSD schedule"
+    },
+    "G15b": {
+      "title": "Pilot losses to 70B"
+    },
+    "G16b": {
+      "title": "Numerical μP transfer"
+    },
+    "G17b": {
+      "title": "10,000 GPU-hour allocation"
+    },
+    "G18c": {
+      "title": "Classroom model code"
+    },
+    "G19a": {
+      "title": "Open-weight continued pretraining"
+    },
+    "G19b": {
+      "title": "LoRA rank scaling"
+    },
+    "G19c": {
+      "title": "Custom open-weight loss"
+    },
+    "G20a": {
+      "title": "Generic attention in Triton"
+    },
+    "G20b": {
+      "title": "Generic attention in CUDA"
+    },
+    "G20c": {
+      "title": "FSDP debugging"
+    },
+    "G20d": {
+      "title": "DeepSpeed ZeRO-3 debugging"
+    },
+    "G20e": {
+      "title": "Megatron-LM debugging"
+    },
+    "X01": {
+      "title": "Inference-optimal overtraining"
+    },
+    "X02": {
+      "title": "Verifiable reward RL"
+    },
+    "X03": {
+      "title": "Process reward models"
+    }
+  }
+]

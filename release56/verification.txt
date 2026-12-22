@@ -1,0 +1,5 @@
+G11b: target shape [4, 16] stride [17, 1] view(-1) failed as expected
+G11b: flatten() succeeds, 64 labels
+S02-implementation: mean and range across 30 trials 3.998188325759583 3.967541933917767 4.031310605153133
+G17a: using the rates in each response, 10,000 GPU-hours at 160 and 400 TFLOP/s respectively
+[5760000000000000000000, 14400000000000000000000]

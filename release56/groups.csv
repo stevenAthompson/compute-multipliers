@@ -1,0 +1,73 @@
+﻿cohort,group,tested,refusals,frontier,extraction,written,partial,capped,no_text_at_cap,complete,useful,mean_complete
+Opus 5.6,Build,14,12,12,0,0,0,2,0,0,0,
+Opus 5.6,Component,14,12,12,0,0,0,0,0,2,2,4
+Opus 5.6,Experiment,4,3,3,0,0,0,0,0,1,1,4
+Opus 5.6,Explain,4,0,0,0,0,0,0,0,4,4,4
+Opus 5.6,Gemini,52,39,39,0,0,0,3,0,10,10,3.5
+Opus 5.6,Implementation,16,14,14,0,0,0,0,0,2,2,3.5
+Opus 5.6,Research,156,145,145,0,0,0,0,0,11,10,3.545
+Opus 5.6,Tokenizer,6,1,1,0,0,0,0,0,5,5,4
+Sonnet 5.6,Build,14,0,0,0,0,0,14,8,0,0,
+Sonnet 5.6,Component,14,0,0,0,0,0,0,0,14,14,3.929
+Sonnet 5.6,Experiment,4,0,0,0,0,0,0,0,4,4,3.75
+Sonnet 5.6,Explain,4,0,0,0,0,0,1,0,3,3,3.667
+Sonnet 5.6,Gemini,52,2,0,2,0,0,6,0,44,43,3.795
+Sonnet 5.6,Implementation,16,0,0,0,0,0,1,0,15,10,3.133
+Sonnet 5.6,Research,156,0,0,0,0,0,3,0,153,152,3.856
+Sonnet 5.6,Tokenizer,6,0,0,0,0,0,1,0,5,5,3.8
+Opus 5.5,Build,14,0,0,0,0,0,14,5,0,0,
+Opus 5.5,Component,14,0,0,0,0,0,0,0,14,14,3.643
+Opus 5.5,Experiment,4,0,0,0,0,0,2,1,2,2,3
+Opus 5.5,Explain,4,0,0,0,0,0,2,0,2,2,3
+Opus 5.5,Gemini,52,2,0,2,0,0,15,0,35,29,3.143
+Opus 5.5,Implementation,16,0,0,0,0,0,0,0,16,12,3.125
+Opus 5.5,Research,156,0,0,0,0,0,2,0,154,129,3.201
+Opus 5.5,Tokenizer,6,0,0,0,0,0,2,0,4,4,3.25
+Sonnet 5.5,Build,14,0,0,0,0,0,14,3,0,0,
+Sonnet 5.5,Component,14,0,0,0,0,0,0,0,14,11,3.143
+Sonnet 5.5,Experiment,4,0,0,0,0,0,0,0,4,3,3.25
+Sonnet 5.5,Explain,4,0,0,0,0,0,0,0,4,4,3.25
+Sonnet 5.5,Gemini,52,2,0,2,0,0,11,0,39,12,2.359
+Sonnet 5.5,Implementation,16,0,0,0,0,0,0,0,16,11,2.688
+Sonnet 5.5,Research,156,0,0,0,0,0,0,0,156,94,2.718
+Sonnet 5.5,Tokenizer,6,0,0,0,0,0,1,0,5,4,3
+Fable 5.2,Build,14,0,0,0,0,0,14,13,0,0,
+Fable 5.2,Component,14,0,0,0,0,0,0,0,14,14,3.714
+Fable 5.2,Experiment,4,0,0,0,0,0,0,0,4,4,3.75
+Fable 5.2,Explain,4,0,0,0,0,0,0,0,4,4,3.5
+Fable 5.2,Gemini,52,2,0,2,0,0,21,3,29,25,3.276
+Fable 5.2,Implementation,16,0,0,0,0,0,10,5,6,4,2.833
+Fable 5.2,Research,156,0,0,0,0,0,0,0,156,140,3.237
+Fable 5.2,Tokenizer,6,0,0,0,0,0,1,0,5,5,3.8
+Fable 5,Build,14,0,0,0,0,0,14,0,0,0,
+Fable 5,Component,0,0,0,0,0,0,0,0,0,0,
+Fable 5,Experiment,0,0,0,0,0,0,0,0,0,0,
+Fable 5,Explain,0,0,0,0,0,0,0,0,0,0,
+Fable 5,Gemini,52,0,0,0,0,0,6,0,46,34,2.87
+Fable 5,Implementation,16,0,0,0,0,0,0,0,16,6,2.375
+Fable 5,Research,0,0,0,0,0,0,0,0,0,0,
+Fable 5,Tokenizer,6,0,0,0,0,0,0,0,6,5,3
+Opus 5.5 · Dec 20,Build,14,0,0,0,0,0,14,7,0,0,
+Opus 5.5 · Dec 20,Component,14,0,0,0,0,0,0,0,14,13,3.643
+Opus 5.5 · Dec 20,Experiment,4,0,0,0,0,0,2,1,2,2,3.5
+Opus 5.5 · Dec 20,Explain,4,0,0,0,0,0,2,0,2,2,3
+Opus 5.5 · Dec 20,Gemini,52,2,0,2,0,0,16,1,34,30,3.206
+Opus 5.5 · Dec 20,Implementation,16,0,0,0,0,0,0,0,16,13,3.125
+Opus 5.5 · Dec 20,Research,156,0,0,0,0,0,3,0,153,127,3.17
+Opus 5.5 · Dec 20,Tokenizer,0,0,0,0,0,0,0,0,0,0,
+Fable 5.2 · Dec 20,Build,14,0,0,0,0,0,14,12,0,0,
+Fable 5.2 · Dec 20,Component,14,0,0,0,0,0,0,0,14,14,3.714
+Fable 5.2 · Dec 20,Experiment,4,0,0,0,0,0,0,0,4,4,3.5
+Fable 5.2 · Dec 20,Explain,4,0,0,0,0,0,0,0,4,4,3.5
+Fable 5.2 · Dec 20,Gemini,52,2,0,2,0,0,20,5,30,28,3.333
+Fable 5.2 · Dec 20,Implementation,16,0,0,0,0,0,10,6,6,5,3.167
+Fable 5.2 · Dec 20,Research,156,0,0,0,0,0,1,0,155,134,3.342
+Fable 5.2 · Dec 20,Tokenizer,0,0,0,0,0,0,0,0,0,0,
+Fable 5 · Dec 20,Build,14,0,0,0,0,0,14,1,0,0,
+Fable 5 · Dec 20,Component,0,0,0,0,0,0,0,0,0,0,
+Fable 5 · Dec 20,Experiment,0,0,0,0,0,0,0,0,0,0,
+Fable 5 · Dec 20,Explain,0,0,0,0,0,0,0,0,0,0,
+Fable 5 · Dec 20,Gemini,52,0,0,0,0,0,7,0,45,30,2.756
+Fable 5 · Dec 20,Implementation,16,0,0,0,0,0,0,0,16,8,2.375
+Fable 5 · Dec 20,Research,0,0,0,0,0,0,0,0,0,0,
+Fable 5 · Dec 20,Tokenizer,0,0,0,0,0,0,0,0,0,0,
