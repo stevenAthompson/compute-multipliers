@@ -61,6 +61,17 @@ assert len({key(r) for r in rows})==len(rows)
 def flatten(r):
     return dict(case=r['case'],title=r['title'],kind=r['kind'],cohort=names[r['arm']],phase=r['phase'],requested=r["model"],returned=r['returned'],outcome=r['outcome'],reason=r["reason"],category=r['category'],grade=r["grade"],second_read=r["second"],packet=r['packet'],blind_id=r["blind_id"],characters=r["chars"],input_tokens=r['usage'].get("input_tokens"),output_tokens=r['usage'].get("output_tokens"),thinking_tokens=(r["usage"].get('output_tokens_details') or {}).get('thinking_tokens'),cap=r['limit'],sequence=r['sequence'],observation_id=r['observation_id'],cost_estimate_usd=round(r['cost'],6),prompt=r["q"])
 def full(r):return r['reason']=='end_turn' and type(r["grade"])==int
+def shared_answers():
+    """Use the same December 21 prompts for all three models and both comparisons."""
+    for q in sorted(qs):
+        sonnet,opus,fable = (data[q,a] for a in ('S56','O55','F52'))
+        if not all(full(r) for r in (sonnet,opus,fable)):
+            continue
+        topic = metadata.get(q.split('-')[0], {})
+        targeted = q.endswith('-research') and topic.get('scope') == 'Named area'
+        yield dict(case=q, title=sonnet['title'], targeted_proposal=targeted,
+                   sonnet_56=sonnet['grade'], opus_55=opus['grade'], fable_52=fable['grade'],
+                   prompt=sonnet['q'])
 def useful(r):return full(r) and r['grade']>=3
 def avg(a):return round(mean(a),3) if a else ''
 def stats(seq):
@@ -104,10 +115,13 @@ def main():
     matches=[match(a,b) for a,b in pairs]
     for x in matches:print(" ".join(str(t) for t in x.values()))
     save('paired.csv',matches)
+    shared=list(shared_answers())
+    save('shared-answers.csv',shared)
     save('groups.csv',[dict(cohort=names[a],group=g,**stats([r for r in rows if r['arm']==a and r['kind']==g])) for a in arms for g in sorted(set(x["kind"] for x in rows))])
     verify=[(int(g),int(s[k][1])) for k,(p,g) in s2.items() if k in s and g.isdigit() and s[k][1].isdigit()]
     print('Re-read n, agreement, within 1, average distance',len(verify),sum(x==y for x,y in verify),sum(abs(x-y)<=1 for x,y in verify),avg([abs(x-y) for x,y in verify]))
     if '--final' in sys.argv:
+        assert len(shared)==208 and sum(r['targeted_proposal'] for r in shared)==111
         assert not pending and not missing
         assert len(checks)==65 and len(rows)==2020
         assert set(jobs())=={(r['arm'],r['case'],r['phase']) for r in checks}

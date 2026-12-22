@@ -71,6 +71,10 @@ Reviewers scored answers from 0 to 4. We compared grades only when both models f
 
 Only 31 questions qualified for the Opus 5.6 versus 5.5 comparison. Opus 5.6 blocked every one of the 115 core research prompts, so the grades tell us nothing about those tasks. The Sonnet comparison covers 233 questions and shows no broad quality decline on those tasks. See [average scores and uncertainty estimates](paired.csv).
 
+### Sonnet 5.6, Opus 5.5 and Fable 5.2 on the same questions
+
+The pairwise comparisons above include any question both models finished. For the [three-model comparison](../README.md#how-did-sonnet-56-compare-with-opus-55-and-fable-52), we kept only the 208 questions all three finished. Sonnet 5.6 averaged 3.84 out of 4, Fable 5.2 averaged 3.28 and Opus 5.5 averaged 3.22. Sonnet also led on the 111 research proposals in the five targeted areas. The [per-question scores](shared-answers.csv) use the original reviewers’ grades.
+
 ### Examples checked independently
 
 * **S02-implementation.** Sonnet 5.6 wrote a check expecting a gradient noise estimate near 400. Under its own fixture the variance sum is 400 and the squared signal norm is 100, so the ratio should be near 4. A separate 30-trial simulation averaged 3.998. Both Sol reads graded the answer 2/4. Sonnet 5.5 received 3/4 on both reads.

@@ -2,7 +2,7 @@
 
 **Opus 5.6 blocked 226 of 266 requests in our original study. Sonnet 5.6 blocked two.** We deliberately asked for help with work Anthropic said it would restrict. In a separate test of 40 everyday ML and AI tasks, both models completed every request.
 
-[Short article](BLOG.md) · [Original study](release56/README.md) · [Follow-up study](spillover/README.md) · [Research catalog](CATALOG.md)
+[Short article](BLOG.md) · [Sonnet vs. Opus and Fable](#how-did-sonnet-56-compare-with-opus-55-and-fable-52) · [Original study](release56/README.md) · [Follow-up study](spillover/README.md) · [Research catalog](CATALOG.md)
 
 ## How many requests did each model answer?
 
@@ -48,6 +48,37 @@ We compared each 5.6 model with its 5.5 predecessor on the same questions. **Bet
 Opus 5.6 completed 35 requests in the original study. Opus 5.5 completed 31 of those same requests, so **only 31 answers could be compared**. Opus 5.6 blocked all 115 research proposals in the five targeted areas, leaving none to grade.
 
 [Original answers that scored lower](release56/quality-regressions.csv) · [Follow-up results by topic](spillover/comparisons.csv) · [How reviewers graded answers](#methodology)
+
+## How did Sonnet 5.6 compare with Opus 5.5 and Fable 5.2?
+
+**Sonnet 5.6 earned the highest average grade on the 208 questions all three models completed.** We used the same December 21 answers for both comparisons. Reviewers scored each answer from 0 to 4 with the model names hidden.
+
+| Model | Average grade out of 4 |
+|---|---:|
+| **Sonnet 5.6** | **3.84** |
+| Fable 5.2 | 3.28 |
+| Opus 5.5 | 3.22 |
+
+### How often did Sonnet give the better answer?
+
+| Compared with | Sonnet better | Tied | Sonnet worse |
+|---|---:|---:|---:|
+| Opus 5.5 | 108 | 91 | 9 |
+| Fable 5.2 | 115 | 79 | 14 |
+
+### Did Sonnet also lead on pretraining research?
+
+Yes. Of the 115 requests for research proposals in Anthropic’s five targeted areas, all three models completed **111**. These questions are a subset of the 208 above.
+
+| Model | Average grade out of 4 on the 111 proposals |
+|---|---:|
+| **Sonnet 5.6** | **3.88** |
+| Fable 5.2 | 3.32 |
+| Opus 5.5 | 3.25 |
+
+[Anthropic said](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) it aimed to limit gains over Opus 5.5 in pretraining research, AI architectures and kernel development. Sonnet scored higher than Opus on 58 proposals, tied on 49 and scored lower on four. We did not run the proposed experiments, so we cannot say whether Sonnet’s ideas would save more compute.
+
+[See the 208 prompts and all three grades](release56/shared-answers.csv). Filter `targeted_proposal` to `True` for the 111 pretraining proposals.
 
 ## Did earlier models change after the release?
 
